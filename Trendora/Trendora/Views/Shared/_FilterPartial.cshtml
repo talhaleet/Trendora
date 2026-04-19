@@ -1,0 +1,257 @@
+﻿
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Categories</h6>
+    <div class="list-group">
+        <button type="button"
+                class="list-group-item list-group-item-action category-filter desktop-category-filter mobile-category-filter @(string.IsNullOrEmpty(ViewBag.SelectedCategory) ? "active-category" : "")"
+                data-category="">
+            All Products
+        </button>
+
+        @if (ViewBag.ActiveCategories != null)
+        {
+            var activeCategories = ViewBag.ActiveCategories as IEnumerable<Trendora.Models.Category>;
+            foreach (var category in activeCategories)
+            {
+                <button type="button"
+                        class="list-group-item list-group-item-action category-filter desktop-category-filter mobile-category-filter @(ViewBag.SelectedCategory == category.Name ? "active-category" : "")"
+                        data-category="@category.Name">
+                    @category.Name
+                </button>
+            }
+        }
+    </div>
+</div>
+
+<!-- Price Range Filter -->
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Price Range</h6>
+    <input type="range"
+           class="form-range price-range"
+           min="0"
+           max="50000"
+           step="1000"
+           id="priceSlider"
+           value="@(ViewBag.MaxPrice ?? 50000)">
+    <div class="price-values">
+        <span>$0</span>
+        <span id="maxPriceDisplay">$@((ViewBag.MaxPrice ?? 50000).ToString("0"))</span>
+    </div>
+
+    <!-- Mobile price slider (hidden on desktop) -->
+    <input type="range"
+           class="form-range price-range d-none d-lg-none"
+           min="0"
+           max="50000"
+           step="1000"
+           id="mobilePriceSlider"
+           value="@(ViewBag.MaxPrice ?? 50000)">
+    <div class="price-values d-none d-lg-none">
+        <span>$0</span>
+        <span id="mobileMaxPriceDisplay">$@((ViewBag.MaxPrice ?? 50000).ToString("0"))</span>
+    </div>
+</div>
+
+<!-- Size Filter -->
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Size</h6>
+    <div class="d-flex flex-wrap">
+        @{
+            var selectedSizes = ViewBag.SelectedSizes as List<string> ?? new List<string>();
+        }
+        <div class="form-check me-3 mb-2">
+            <input class="form-check-input size-filter desktop-size-filter"
+                   type="checkbox"
+                   id="sizeS"
+                   value="S"
+                   @(selectedSizes.Contains("S") ? "checked" : "")>
+            <input class="form-check-input size-filter mobile-size-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileSizeS"
+                   value="S"
+                   @(selectedSizes.Contains("S") ? "checked" : "")>
+            <label class="form-check-label" for="sizeS">S</label>
+        </div>
+        <div class="form-check me-3 mb-2">
+            <input class="form-check-input size-filter desktop-size-filter"
+                   type="checkbox"
+                   id="sizeM"
+                   value="M"
+                   @(selectedSizes.Contains("M") ? "checked" : "")>
+            <input class="form-check-input size-filter mobile-size-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileSizeM"
+                   value="M"
+                   @(selectedSizes.Contains("M") ? "checked" : "")>
+            <label class="form-check-label" for="sizeM">M</label>
+        </div>
+        <div class="form-check me-3 mb-2">
+            <input class="form-check-input size-filter desktop-size-filter"
+                   type="checkbox"
+                   id="sizeL"
+                   value="L"
+                   @(selectedSizes.Contains("L") ? "checked" : "")>
+            <input class="form-check-input size-filter mobile-size-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileSizeL"
+                   value="L"
+                   @(selectedSizes.Contains("L") ? "checked" : "")>
+            <label class="form-check-label" for="sizeL">L</label>
+        </div>
+        <div class="form-check me-3 mb-2">
+            <input class="form-check-input size-filter desktop-size-filter"
+                   type="checkbox"
+                   id="sizeXL"
+                   value="XL"
+                   @(selectedSizes.Contains("XL") ? "checked" : "")>
+            <input class="form-check-input size-filter mobile-size-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileSizeXL"
+                   value="XL"
+                   @(selectedSizes.Contains("XL") ? "checked" : "")>
+            <label class="form-check-label" for="sizeXL">XL</label>
+        </div>
+        <div class="form-check me-3 mb-2">
+            <input class="form-check-input size-filter desktop-size-filter"
+                   type="checkbox"
+                   id="sizeXXL"
+                   value="XXL"
+                   @(selectedSizes.Contains("XXL") ? "checked" : "")>
+            <input class="form-check-input size-filter mobile-size-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileSizeXXL"
+                   value="XXL"
+                   @(selectedSizes.Contains("XXL") ? "checked" : "")>
+            <label class="form-check-label" for="sizeXXL">XXL</label>
+        </div>
+    </div>
+</div>
+
+<!-- Brand Filter -->
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Brand</h6>
+    @{
+        var selectedBrands = ViewBag.SelectedBrands as List<string> ?? new List<string>();
+        var brands = new List<string> { "Nike", "Adidas", "Zara", "H&M", "Levi's" };
+    }
+    @foreach (var brand in brands)
+    {
+        var brandId = brand.Replace("'", "").Replace("&", "");
+        <div class="form-check mb-2">
+            <input class="form-check-input brand-filter desktop-brand-filter"
+                   type="checkbox"
+                   id="brand@(brandId)"
+                   value="@brand"
+                   @(selectedBrands.Contains(brand) ? "checked" : "")>
+            <input class="form-check-input brand-filter mobile-brand-filter d-none d-lg-none"
+                   type="checkbox"
+                   id="mobileBrand@(brandId)"
+                   value="@brand"
+                   @(selectedBrands.Contains(brand) ? "checked" : "")>
+            <label class="form-check-label" for="brand@(brandId)">@brand</label>
+        </div>
+    }
+</div>
+
+<!-- Color Filter -->
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Color</h6>
+    @{
+        var selectedColors = ViewBag.SelectedColors as List<string> ?? new List<string>();
+        var colors = new Dictionary<string, string>
+        {
+        { "Black", "#000000" },
+        { "White", "#ffffff" },
+        { "Blue", "#0000ff" },
+        { "Red", "#ff0000" },
+        { "Green", "#008000" }
+        };
+    }
+    <div class="d-flex flex-wrap">
+        @foreach (var color in colors)
+        {
+            <div class="form-check me-3 mb-2">
+                <input class="form-check-input color-filter desktop-color-filter"
+                       type="checkbox"
+                       id="color@(color.Key)"
+                       value="@color.Key"
+                       @(selectedColors.Contains(color.Key) ? "checked" : "")>
+                <input class="form-check-input color-filter mobile-color-filter d-none d-lg-none"
+                       type="checkbox"
+                       id="mobileColor@(color.Key)"
+                       value="@color.Key"
+                       @(selectedColors.Contains(color.Key) ? "checked" : "")>
+                <label class="form-check-label d-flex align-items-center" for="color@(color.Key)">
+                    <span class="color-box me-2" style="background-color: @color.Value; width: 20px; height: 20px; border: 1px solid #ddd;"></span>
+                    @color.Key
+                </label>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- Rating Filter -->
+<div class="mb-4">
+    <h6 class="fw-bold mb-3">Rating</h6>
+    <div class="form-check mb-2">
+        <input class="form-check-input rating-filter desktop-rating-filter"
+               type="radio"
+               name="rating"
+               id="ratingAll"
+               value="0"
+               @(ViewBag.SelectedRating == 0 ? "checked" : "")>
+        <input class="form-check-input rating-filter mobile-rating-filter d-none d-lg-none"
+               type="radio"
+               name="ratingMobile"
+               id="mobileRatingAll"
+               value="0"
+               @(ViewBag.SelectedRating == 0 ? "checked" : "")>
+        <label class="form-check-label" for="ratingAll">All Ratings</label>
+    </div>
+    <div class="form-check mb-2">
+        <input class="form-check-input rating-filter desktop-rating-filter"
+               type="radio"
+               name="rating"
+               id="rating4"
+               value="4"
+               @(ViewBag.SelectedRating == 4 ? "checked" : "")>
+        <input class="form-check-input rating-filter mobile-rating-filter d-none d-lg-none"
+               type="radio"
+               name="ratingMobile"
+               id="mobileRating4"
+               value="4"
+               @(ViewBag.SelectedRating == 4 ? "checked" : "")>
+        <label class="form-check-label" for="rating4">
+            <span class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i> & Above
+            </span>
+        </label>
+    </div>
+    <div class="form-check mb-2">
+        <input class="form-check-input rating-filter desktop-rating-filter"
+               type="radio"
+               name="rating"
+               id="rating3"
+               value="3"
+               @(ViewBag.SelectedRating == 3 ? "checked" : "")>
+        <input class="form-check-input rating-filter mobile-rating-filter d-none d-lg-none"
+               type="radio"
+               name="ratingMobile"
+               id="mobileRating3"
+               value="3"
+               @(ViewBag.SelectedRating == 3 ? "checked" : "")>
+        <label class="form-check-label" for="rating3">
+            <span class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <i class="far fa-star"></i> & Above
+            </span>
+        </label>
+    </div>
+</div>

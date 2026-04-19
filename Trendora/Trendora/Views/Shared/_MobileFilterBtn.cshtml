@@ -1,0 +1,27 @@
+@model IEnumerable<Trendora.Models.Product>
+
+<div class="mobile-filter-bar d-lg-none bg-white shadow-lg border-top">
+    <div class="container-fluid">
+        <div class="row g-2 align-items-center justify-content-between p-3">
+            <!-- Filter Button -->
+            <div class="col-auto">
+                <button class="btn btn-outline-dark btn-sm d-flex align-items-center gap-2" id="mobileFilterBtn">
+                    <i class="fas fa-filter"></i>
+                    <span>Filters</span>    
+                </button>
+            </div>
+            <div class="col-6">
+                <div class="d-flex align-items-center justify-content-end">
+                    <span class="me-2">Sort:</span>
+                    <select class="form-select form-select-sm mobile-sort-select" style="width: auto;" id="mobileSortSelect">
+                        <option value="featured" selected="@(ViewBag.SortBy == "featured" ? "selected" : "")">Featured</option>
+                        <option value="price-low" selected="@(ViewBag.SortBy == "price-low" ? "selected" : "")">Price: Low to High</option>
+                        <option value="price-high" selected="@(ViewBag.SortBy == "price-high" ? "selected" : "")">Price: High to Low</option>
+                        <option value="rating" selected="@(ViewBag.SortBy == "rating" ? "selected" : "")">Highest Rated</option>
+                        <option value="newest" selected="@(ViewBag.SortBy == "newest" ? "selected" : "")">Newest</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

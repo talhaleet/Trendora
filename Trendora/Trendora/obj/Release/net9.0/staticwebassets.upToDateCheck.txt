@@ -1,0 +1,258 @@
+wwwroot\css\admin.css
+wwwroot\css\bg.css
+wwwroot\css\cart.css
+wwwroot\css\checkout.css
+wwwroot\css\ConfirmOrder.css
+wwwroot\css\contact.css
+wwwroot\css\explore.css
+wwwroot\css\index.css
+wwwroot\css\order.css
+wwwroot\css\Profile.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\Categories\1e14f1be-7db2-47b7-b1fa-f7515fa22a2f.png
+wwwroot\images\Categories\31c3428d-924a-4df4-a2c7-7fa4dec19e46.avif
+wwwroot\images\Categories\31ef22fe-d07b-4cc8-a591-d113c9083e2e.png
+wwwroot\images\Categories\3b5b4b24-fbb7-4aff-8584-d2cb61a7a530.png
+wwwroot\images\Categories\3d16b79d-251b-423d-8c54-3e476494017f.jfif
+wwwroot\images\Categories\456469a4-e5fa-4973-867b-d48432ed4bf6.jpg
+wwwroot\images\Categories\50a2e88e-e72f-4918-98b2-1febd4eb2baa.jpg
+wwwroot\images\Categories\52b4bad1-88a3-4465-a59a-5a3076722855.png
+wwwroot\images\Categories\670af7eb-f066-46c8-88e0-4e5afad2f0d0.jpg
+wwwroot\images\Categories\70e7dc28-645e-4596-9fa9-a332b671fa8a.jfif
+wwwroot\images\Categories\79a4cb7f-e7ce-4930-b96d-84c6e9a860db.jpg
+wwwroot\images\Categories\7ef94363-1102-472b-ba36-b87461d216a1.jpg
+wwwroot\images\Categories\8919b4cc-2b36-402b-8953-42f7eba2bcc3.jfif
+wwwroot\images\Categories\927e585b-ede5-47a6-9c26-b5559fd2fbcd.jpg
+wwwroot\images\Categories\9ceaf6b6-53cd-44c7-90bb-71ebde535226.jpg
+wwwroot\images\Categories\a7b7edbf-28ec-4b70-b7e8-c003fd99dea8.png
+wwwroot\images\Categories\bcbedef6-5e7b-4847-b5b3-09fe84e2630b.jpg
+wwwroot\images\Categories\c0835c5a-36d6-4754-82a7-065994d65561.jpg
+wwwroot\images\Categories\c4987b7c-e9ee-4c8e-a4e7-361f4fbc868b.png
+wwwroot\images\Categories\cb290e44-b7bc-41dd-948d-c842a897d1be.png
+wwwroot\images\Categories\daedd7d6-2cee-4581-8bfd-499f2005368b.png
+wwwroot\images\Categories\e96fac92-5a42-446c-a305-aa89ad960f0b.png
+wwwroot\images\Categories\f47fb0b0-b639-4cf2-b64b-7f602bb86975.png
+wwwroot\images\Categories\f865de66-d85b-4089-bcf6-a1983243be86.jpg
+wwwroot\images\Products\06a90413-b6ff-451f-8de5-a157ebb1995c.jpg
+wwwroot\images\Products\0b4feff4-cfa0-4d37-8eae-76ae9ed5cdea.jpg
+wwwroot\images\Products\0dc0b4d5-113c-477a-89c0-1e8a3e4d52ec.jpg
+wwwroot\images\Products\0e1128c6-0ed2-497c-a41b-ad897caf27df.png
+wwwroot\images\Products\106d4db9-2a95-4d96-86a5-2366e1ee1cb8.jpg
+wwwroot\images\Products\10a04e2c-7c0c-4452-8849-6af34b9aa19b.jpg
+wwwroot\images\Products\1a1c1b7a-dac9-4e0b-bdd3-ca44e1f3a6df.jpg
+wwwroot\images\Products\1b45bc54-b9d4-430e-a2f7-bdec8735241f.jpg
+wwwroot\images\Products\1c1679de-2acb-483b-b2d0-2a7418f670fb.png
+wwwroot\images\Products\1c2cdb8f-3ebf-4580-a50f-f53fabf9b90b.png
+wwwroot\images\Products\27d9cd39-323b-4d92-83f6-33b04f146488.jpg
+wwwroot\images\Products\280ad6c6-7171-4739-93dd-9557a07b8ef6.jpg
+wwwroot\images\Products\283318ed-413b-4b51-87b0-45059796bf13.jpg
+wwwroot\images\Products\2d32d1fc-7bce-422e-b8d1-45198bcaa3de.jpg
+wwwroot\images\Products\2e125959-d8e9-4c30-a046-9b56747ea5d2.jpg
+wwwroot\images\Products\3580e3fc-5dd3-4282-9df4-11f4188954a8.jpg
+wwwroot\images\Products\3e45643d-b4a0-4368-9dc0-ec3ee0af91cb.jpg
+wwwroot\images\Products\4388447d-30f1-4f85-94f0-731a191b94c1.jpg
+wwwroot\images\Products\54b8cce9-8f3f-4c52-81cc-cb15b11954c1.jpg
+wwwroot\images\Products\54d99372-c8f5-4467-bee0-13f014ff00d9.jpg
+wwwroot\images\Products\566591eb-72ca-4f77-ba9d-542a6ac95f7a.jpg
+wwwroot\images\Products\5bfe0e66-b12e-40ba-b288-f963c1be23b8.jpg
+wwwroot\images\Products\5d12a6aa-2062-41c2-921d-62c85399e846.png
+wwwroot\images\Products\600fe058-278d-4e68-a44c-3e0bbd7d0274.png
+wwwroot\images\Products\606d9a67-abef-42d0-b025-652dbd0ede72.png
+wwwroot\images\Products\610f5054-61bd-4c60-826a-8551fa5f62fd.jpg
+wwwroot\images\Products\6308c8ba-66c1-4eaf-a7a2-1bdd1d7327c9.jpg
+wwwroot\images\Products\6a87abc6-594a-4317-9576-8ec93de542ff.png
+wwwroot\images\Products\6bfb5a21-712a-4404-b59c-2d66a4d6def0.jpg
+wwwroot\images\Products\76577306-e231-4a4c-b181-aac9adfab0d4.jpg
+wwwroot\images\Products\80e2618e-9b5f-44d6-ae76-e29cfb15481c.jpg
+wwwroot\images\Products\836fc8ea-a9a6-4831-90bf-4de0ab152ed5.jpg
+wwwroot\images\Products\89cf03fc-cc45-4c25-98d9-5f7871448b9d.jpg
+wwwroot\images\Products\8ecea5f0-ce7f-4846-96d6-950df306942a.png
+wwwroot\images\Products\94579cd2-7fdc-482a-82c2-e98fda2bf657.jpg
+wwwroot\images\Products\98c5bba7-4e78-47a2-8bfc-451560135db0.png
+wwwroot\images\Products\9a211b37-2fb7-4195-8124-499297105b5b.jpg
+wwwroot\images\Products\9db0d2fe-a5be-4a6b-9eb9-03569991cedd.jpg
+wwwroot\images\Products\a2ce011e-cb90-4e5e-9ee8-c39bb9cd596e.jpg
+wwwroot\images\Products\a2e1d263-fe11-4de5-ae43-281ad61cf858.png
+wwwroot\images\Products\a4633163-171a-40b4-aa4e-4534d45647da.jpg
+wwwroot\images\Products\ab458fff-a63f-4157-b5cf-327667159624.jpg
+wwwroot\images\Products\ab8a0f49-95c9-4f41-bfa9-e94af92dfa93.jpg
+wwwroot\images\Products\ac5dbd41-9b53-4506-9bf4-2bdccfe7c675.png
+wwwroot\images\Products\b131132a-a2ce-479f-b01c-147fa9310a37.jpg
+wwwroot\images\Products\b770bdee-44de-41b7-92c2-0f76101761aa.jpg
+wwwroot\images\Products\be9f4eed-f17f-4e7b-a87b-04461d5c212c.jpg
+wwwroot\images\Products\cbd6f9cd-ad63-41e3-9b24-e8f4ffc104de.jpg
+wwwroot\images\Products\d196a27f-e9ff-4132-9a7f-c4bedc6cf541.png
+wwwroot\images\Products\d48df1c4-37a9-40f6-9c0d-aed41be622b4.jpg
+wwwroot\images\Products\d4c698fc-9e2c-477f-96c4-cc1699ddc571.png
+wwwroot\images\Products\d6f161f9-6a3c-4bea-b56d-5154ba25f234.png
+wwwroot\images\Products\e44cff8a-4534-4b04-a3a4-a06d5d9cf4c9.jpg
+wwwroot\images\Products\e6c49015-c1f6-42cf-8902-0d58b1321165.png
+wwwroot\images\Products\e737d0c7-1b76-49a1-bf6e-1b23c1a47dc9.jpg
+wwwroot\images\Products\ead8a39b-98d4-46d9-934c-fe29b6adf0d1.png
+wwwroot\images\Products\ecac40a2-30c0-42c4-aace-6da5fd124eaa.png
+wwwroot\images\Products\ed3a9080-0b08-4f3b-b420-95679ed15768.png
+wwwroot\images\Products\ef1a692f-1199-4e73-ad96-1ea06b7f9b21.png
+wwwroot\images\Products\f0ba921b-7d4f-4512-acf6-31f621489b98.png
+wwwroot\images\Products\f34f2e6a-f9a6-4239-b291-20f729cdbe48.jpg
+wwwroot\images\Products\f3d098a6-7766-436e-bfca-3a663441fd8b.jpg
+wwwroot\images\Products\fcaacdc9-7c2f-4a93-8696-987b5b40f703.jpg
+wwwroot\images\profiles\04c0736b-be5a-4435-a976-916e15f3f04e_d9bb4822-16c3-411d-b831-bfa2ddfc3027.jpg
+wwwroot\images\profiles\111909d3-2039-44cc-a98d-c1576f62d324_457ab5eb-f531-492d-9651-07edbca49ad3.jpg
+wwwroot\images\profiles\3c592299-1730-45d0-8b83-1738e1983220_2c4c5d1b-e3fe-4d12-8ad0-a2bf46758a98.jpg
+wwwroot\images\profiles\3c592299-1730-45d0-8b83-1738e1983220_46923dd0-5f94-4486-89ab-99f8d1b9c688.jpg
+wwwroot\images\profiles\3c592299-1730-45d0-8b83-1738e1983220_5227e6fa-e7fa-43a2-bef5-b94ec156cf02.jpg
+wwwroot\images\profiles\3c592299-1730-45d0-8b83-1738e1983220_d1a13b06-55f2-435f-baac-73e510165830.jpg
+wwwroot\images\profiles\6176d5fb-c0d2-4087-be83-0b676799c084_4700a27d-cca0-47d8-bb00-6e98bc23f2d5.jpg
+wwwroot\images\profiles\6176d5fb-c0d2-4087-be83-0b676799c084_59773e06-4e8a-4f71-946a-9396b78465dc.jpg
+wwwroot\images\profiles\6176d5fb-c0d2-4087-be83-0b676799c084_b8959601-a6b0-431e-851b-d8b45aee65ae.jpg
+wwwroot\images\profiles\6ca4b82e-0c37-459c-b61f-be2158ba738a_bf6fd0c8-b3f8-49a5-a9b1-2069856e6fdb.jpg
+wwwroot\images\profiles\7afea889-d3fb-4b82-939d-c7dde58c929e_56ac10f2-c0ce-4bbc-8fbe-99dd0f4b41e0.jpg
+wwwroot\images\profiles\7afea889-d3fb-4b82-939d-c7dde58c929e_5d311063-9af2-4d8e-9fe5-9c10c5c2fe2e.jpg
+wwwroot\images\profiles\7afea889-d3fb-4b82-939d-c7dde58c929e_da6a2f3e-16fc-4555-81f7-0412828bd9a9.jpg
+wwwroot\images\profiles\b9bb52fb-bb12-434e-8664-044096640e6d_a2afed49-f802-4207-84c0-7278c77ddb5b.jpg
+wwwroot\images\profiles\bc36cfe4-9457-418c-bc34-6873161cc517_fcb46ce3-a0a5-4950-857a-eb7c27c4efe2.jpg
+wwwroot\js\Cart.js
+wwwroot\js\index.js
+wwwroot\js\order.js
+wwwroot\js\Profile.js
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\LocalAssets\vid.mp4
+wwwroot\Logs\logger.txt
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\js\site.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\js\Profile.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\js\order.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\js\index.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\js\Cart.js
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\favicon.ico
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\site.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\Profile.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\order.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\index.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\explore.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\contact.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\ConfirmOrder.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\checkout.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\cart.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\bg.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\css\admin.css
+C:\Users\admin\Desktop\5th Semester\Trendora\Trendora\wwwroot\Logs\logger.txt

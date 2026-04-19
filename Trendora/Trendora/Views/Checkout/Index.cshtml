@@ -1,0 +1,145 @@
+﻿@model Trendora.Models.ViewModels.CheckoutViewModel;
+@{
+    ViewData["Title"] = "Checkout";
+    var cart = ViewBag.Cart as Trendora.Models.Cart;
+}
+
+<link rel="stylesheet" href="~/css/checkout.css">
+
+<div class="container checkout-container py-5">
+    <div class="row">
+        <div class="col-lg-7">
+            <h3 class="fw-bold mb-4">Checkout</h3>
+
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <form asp-action="PlaceOrder" method="post" id="checkoutForm">
+                @Html.AntiForgeryToken()
+                
+                <div class="row mb-3">
+                    <div class="col">
+                        <label class="form-label">First Name *</label>
+                        <input type="text" class="form-control" asp-for="FirstName" placeholder="Muhammad" required>
+                        <span asp-validation-for="FirstName" class="text-danger small"></span>
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Last Name *</label>
+                        <input type="text" class="form-control" asp-for="LastName" placeholder="Talha" required>
+                        <span asp-validation-for="LastName" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email Address *</label>
+                    <input type="email" class="form-control" asp-for="Email" value="@ViewBag.UserEmail" placeholder="example@gmail.com" required>
+                    <span asp-validation-for="Email" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phone Number *</label>
+                    <input type="tel" class="form-control" asp-for="PhoneNumber" placeholder="+92 300 0000000" required>
+                    <span asp-validation-for="PhoneNumber" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Shipping Address *</label>
+                    <textarea class="form-control" asp-for="ShippingAddress" placeholder="123 Street, City, Country" rows="3" required></textarea>
+                    <span asp-validation-for="ShippingAddress" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Payment Method *</label>
+                    <select class="form-select" asp-for="PaymentMethod" required>
+                        <option value="Cash on Delivery" selected>Cash on Delivery</option>
+                        <option value="Credit/Debit Card">Credit / Debit Card</option>
+                        <option value="Bank Transfer">Bank Transfer</option>
+                        <option value="JazzCash">JazzCash</option>
+                        <option value="EasyPaisa">EasyPaisa</option>
+                    </select>
+                    <span asp-validation-for="PaymentMethod" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Order Notes (Optional)</label>
+                    <textarea class="form-control" asp-for="Notes" placeholder="Any special instructions..." rows="2"></textarea>
+                </div>
+
+                <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                    <label class="form-check-label" for="termsCheck">
+                        I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                </div>
+            </form>
+        </div>
+        
+        <div class="col-lg-5">
+            <div class="order-summary shadow-sm p-4 rounded">
+                <h5 class="fw-bold mb-4">Order Summary</h5>
+
+                <div id="orderItems" class="mb-3">
+                    @if (cart?.Items != null)
+                    {
+                        @foreach (var item in cart.Items)
+                        {
+                            <div class="product-item d-flex justify-content-between mb-2 pb-2 border-bottom">
+                                <div>
+                                    <div class="fw-semibold">@item.ProductName</div>
+                                    <small class="text-muted">
+                                        @if (!string.IsNullOrEmpty(item.Size))
+                                        {
+                                            <span>Size: @item.Size</span>
+                                        }
+                                        @if (!string.IsNullOrEmpty(item.Color))
+                                        {
+                                            <span class="ms-2">Color: @item.Color</span>
+                                        }
+                                        <span class="ms-2">Qty: @item.Quantity</span>
+                                    </small>
+                                </div>
+                                <span class="fw-semibold">$@item.TotalPrice.ToString("0.00")</span>
+                            </div>
+                        }
+                    }
+                </div>
+
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Subtotal</span>
+                    <span>$@(cart?.TotalPrice.ToString("0.00") ?? "0.00")</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Shipping</span>
+                    <span>$5.00</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tax (8%)</span>
+                    <span>$@((cart?.TotalPrice * 0.08m)?.ToString("0.00") ?? "0.00")</span>
+                </div>
+                
+                <hr class="my-3">
+                
+                <div class="d-flex justify-content-between fw-bold fs-5">
+                    <span>Total:</span>
+                    <span class="text-primary">$@(((cart?.TotalPrice ?? 0) + 5 + (cart?.TotalPrice * 0.08m ?? 0)).ToString("0.00"))</span>
+                </div>
+
+                <button type="submit" form="checkoutForm" class="btn btn-dark w-100 mt-4 py-3">
+                    <i class="fas fa-lock me-2"></i> Place Order
+                </button>
+                
+                <div class="text-center mt-3">
+                    <a href="/Cart" class="text-decoration-none">
+                        <i class="fas fa-arrow-left me-1"></i> Return to Cart
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="~/js/order.js"></script>

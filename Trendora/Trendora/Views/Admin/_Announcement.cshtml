@@ -1,0 +1,33 @@
+﻿<div class="management-section" id="announcementSection">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-bullhorn"></i>
+            Send Announcement
+        </h2>
+        <button class="close-section" onclick="hideSection('announcementSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <form id="announcementForm" method="post">
+        @Html.AntiForgeryToken()
+
+        <div class="mb-4">
+            <label class="form-label fw-bold">Send Announcement to All Users</label>
+            <textarea class="form-control" name="message" rows="4"
+                      placeholder="Enter your announcement message here..." required></textarea>
+            <div class="form-text">
+                This message will be sent to all connected users in real-time.
+            </div>
+        </div>
+
+        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+            <button type="button" class="btn btn-outline-secondary" onclick="testConnection()">
+                <i class="fas fa-bell me-2"></i>Test Connection
+            </button>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane me-2"></i>Send Announcement
+            </button>
+        </div>
+    </form>
+</div>

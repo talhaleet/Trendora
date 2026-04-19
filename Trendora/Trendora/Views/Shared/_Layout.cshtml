@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Antiforgery
+@{
+    var antiforgeryToken = Antiforgery.GetAndStoreTokens(Context).RequestToken;
+}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="request-verification-token" content="@antiforgeryToken" />
+    <title>Trendora - Discover Your Style</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/css/index.css">
+    <link rel="stylesheet" href="~/css/site.css">
+ 
+</head>
+<body>
+    <div class="whatsapp-float whatsapp-ring" id="whatsappFloat">
+        <div class="whatsapp-tooltip">Chat with us on WhatsApp!</div>
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <div class="whatsapp-widget" id="whatsappWidget">
+        <div class="whatsapp-widget-header">
+            <i class="fab fa-whatsapp fa-lg"></i>
+            <div>
+                <h6 class="mb-0">Trendora Support</h6>
+                <small>Typically replies within 5 minutes</small>
+            </div>
+            <button class="whatsapp-widget-close" id="closeWidget">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="whatsapp-widget-body">
+            <p class="mb-3">Hello! 👋 How can we help you today?</p>
+            <a href="https://wa.me/1234567890?text=Hello%20Trendora%20Support,%20I%20need%20help%20with..." 
+               target="_blank" 
+               class="btn btn-success w-100">
+                <i class="fab fa-whatsapp me-2"></i>Start Chat
+            </a>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/Home/">Trendora</a>
+            <button class="navbar-toggler" 
+                    type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/Home/" onclick="closeNavbar()">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Explore/" onclick="closeNavbar()">Explore</a>
+                    </li>
+                   
+                    <li class="nav-item">
+                        <a class="nav-link" href="/NewArrivals/" onclick="closeNavbar()">New Arrivals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Sale/" onclick="closeNavbar()">Sale</a>
+                    </li>
+                      @if (!User.IsInRole("Admin"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Contact/">Contact Us</a>
+                        </li>
+                    }
+
+                  
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-danger" href="/Admin">Admin Panel</a>
+                        </li>
+                    }
+                </ul>
+                  @if (!User.IsInRole("Admin"))
+                    {
+                <a href="/Cart/" class="btn btn-outline-dark position-relative me-2" onclick="closeNavbar()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                        0
+                    </span>
+                </a>
+                <a href="/Account/" class="btn btn-outline-dark me-2"><i class="fas fa-user"></i></a>
+                    }
+
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <form asp-area="Identity" asp-page="/Account/Logout" method="post">
+                        <button type="submit" class="btn btn-dark"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                    </form>
+                }
+                else
+                {
+                    <a href="/Identity/Account/Login" class="btn btn-dark"><i class="fas fa-sign-in-alt"></i> Login</a>
+                }
+            </div>
+        </div>
+    </nav>
+    <main role="main" class="pb-3">
+        @RenderBody()
+    </main>
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5 class="footer-heading">SHOP</h5>
+                    <ul class="footer-links">
+                        <li><a href="/Category/">Categories</a></li>
+                        <li><a href="/NewArrivals/">New Arrivals</a></li>
+                        <li><a href="/Sale/">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5 class="footer-heading">INFORMATION</h5>
+                    <ul class="footer-links">
+                        <li><a href="/Explore/">Explore Shop</a></li>
+                        <li><a href="/Contact/">Contact Us</a></li>
+                        <li><a href="/Sale/">Our Sale</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5 class="footer-heading">CUSTOMER SERVICE</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Store Guide</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <h5 class="footer-heading">PAYMENT METHODS</h5>
+                    <div class="mb-3">
+                        <i class="fab fa-cc-visa payment-icons"></i>
+                        <i class="fab fa-cc-mastercard payment-icons"></i>
+                        <i class="fab fa-cc-paypal payment-icons"></i>
+                    </div>
+
+                    <h5 class="footer-heading mt-4">FOLLOW US</h5>
+                    <div>
+                        <a href="#" class="social-icons"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icons"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icons"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icons"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: #444;">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright mb-0">© 2025 Trendora. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="copyright me-3">Privacy Policy</a>
+                    <a href="#" class="copyright">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/index.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+    @await RenderSectionAsync("ExploreScript", required: false)
+</body>
+</html>

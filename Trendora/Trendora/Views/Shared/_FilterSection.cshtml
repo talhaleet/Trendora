@@ -1,0 +1,244 @@
+﻿@model IEnumerable<Trendora.Models.Product>
+
+
+    <section class="search-section py-4 bg-light">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="d-flex">
+                    <input class="form-control me-2"
+                           type="search"
+                           id="searchInput"
+                           placeholder="Search products..."
+                           aria-label="Search"
+                           value="@ViewBag.SearchTerm">
+                    <button class="btn btn-dark" type="button" id="searchButton">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="filter-section">
+        <div class="container">
+            <div class="row">
+                <!-- Desktop Filters Sidebar (Hidden on mobile) -->
+                <div class="col-lg-3 d-none d-lg-block mb-4">
+                    <div class="filter-card card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <span>Filters</span>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" id="clearFilters">
+                                Clear All
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <!-- Desktop Filter Content - Same as before -->
+                            @await Html.PartialAsync("_FilterPartial", new { 
+                                ActiveCategories = ViewBag.ActiveCategories,
+                                SelectedCategory = ViewBag.SelectedCategory,
+                                SelectedSizes = ViewBag.SelectedSizes,
+                                SelectedBrands = ViewBag.SelectedBrands,
+                                SelectedColors = ViewBag.SelectedColors,
+                                SelectedRating = ViewBag.SelectedRating,
+                                SortBy = ViewBag.SortBy,
+                                MaxPrice = ViewBag.MaxPrice
+                            })
+                        </div>
+                    </div>
+                </div> 
+
+                <!-- Products Grid -->
+                <div class="col-lg-9 col-12">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="mb-0" id="pageTitle">
+                            @if (!string.IsNullOrEmpty(ViewBag.SelectedCategory))
+                            {
+                                <text>@ViewBag.SelectedCategory</text>
+                            }
+                            else
+                            {
+                                <text>All Products</text>
+                            }
+                            <small class="text-muted fs-6" id="productCount">(@Model?.Count() ?? 0 products found)</small> 
+                        </h4>
+                        <div class="d-none d-lg-flex align-items-center">
+                            <span class="me-2">Sort by:</span>
+                            <select class="form-select form-select-sm" style="width: auto;" id="desktopSortSelect">
+                                <option value="featured" selected="@(ViewBag.SortBy == "featured" ? "selected" : "")">Featured</option>
+                                <option value="price-low" selected="@(ViewBag.SortBy == "price-low" ? "selected" : "")">Price: Low to High</option>
+                                <option value="price-high" selected="@(ViewBag.SortBy == "price-high" ? "selected" : "")">Price: High to Low</option>
+                                <option value="rating" selected="@(ViewBag.SortBy == "rating" ? "selected" : "")">Highest Rated</option>
+                                <option value="newest" selected="@(ViewBag.SortBy == "newest" ? "selected" : "")">Newest</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Products Container -->
+                    <div class="row" id="productsContainer">
+                        @if (Model != null && Model.Any())
+                        { 
+                            @foreach(var product in Model)
+                            {
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card product-card h-100">
+                                        <div class="position-relative">
+                                            @if (!string.IsNullOrEmpty(product.ImagePath))
+                                            {
+                                                <img src="@product.ImagePath"
+                                                     class="card-img-top product-img" alt="@product.Name">
+                                            }
+                                            else
+                                            {
+                                                <img src="https://via.placeholder.com/300x200?text=No+Image"
+                                                     class="card-img-top product-img" alt="No Image Available">
+                                            }
+                                            @if (product.IsNew)
+                                            {
+                                                <span class="product-badge">New</span>
+                                            }
+                                            @if (product.IsSale)
+                                            {
+                                                <span class="product-badge sale-badge">Sale</span>
+                                            }
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title">@product.Name</h5>
+                                            <p class="card-text text-muted">@product.Brand</p>
+                                            <div class="rating mb-2">
+                                                @for (int i = 1; i <= 5; i++)
+                                                {
+                                                    if (i <= Math.Floor(product.Rating))
+                                                    {
+                                                        <i class="fas fa-star"></i>
+                                                    }
+                                                    else if (i == Math.Ceiling(product.Rating) && product.Rating % 1 > 0)
+                                                    {
+                                                        <i class="fas fa-star-half-alt"></i>
+                                                    }
+                                                    else
+                                                    {
+                                                        <i class="far fa-star"></i>
+                                                    }
+                                                }
+                                                <span class="text-muted ms-1">(@product.Rating.ToString("0.0"))</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                                <div>
+                                                    @if (product.OriginalPrice > 0 && product.Price < product.OriginalPrice)
+                                                    {
+                                                        <span class="price">$@product.Price.ToString("0.00")</span>
+                                                        <span class="original-price text-muted"><del>$@product.OriginalPrice.ToString("0.00")</del></span>
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="price">$@product.Price.ToString("0.00")</span>
+                                                    }
+                                                </div>
+                                            </div>
+                                            <div class="d-grid gap-2 mt-3">
+                                                <button class="btn btn-outline-dark btn-view-details" 
+                                                        data-bs-toggle="modal" 
+                                                        data-bs-target="#productModal_@product.ProductId">
+                                                    View Details
+                                                </button>
+                                                  @if (!User.IsInRole("Admin"))
+                                            {
+                                                @if (product.Quantity > 0)
+                                                {
+                                                    <button class="btn btn-dark btn-add-to-cart"
+                                                    onclick="addToCart(@product.ProductId, '@System.Net.WebUtility.HtmlEncode(product.Name)')">
+                                                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                                                    </button>
+                                                }
+                                                else
+                                                {
+                                                    <button class="btn btn-secondary w-100" disabled>Out of Stock</button>
+                                                }
+                                            }
+                                        </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-12">
+                                <div class="text-center py-5">
+                                    <i class="fas fa-search fa-3x text-muted mb-3"></i>
+                                    <h4 class="text-muted">No products found</h4>
+                                    <p class="text-muted">Try adjusting your filters or search term</p>
+                                    <button class="btn btn-dark" onclick="clearAllFilters()">Clear All Filters</button>
+                                </div>
+                            </div>
+                        } 
+                    </div>
+
+                    <!-- Pagination -->
+                    <div id="paginationContainer">
+                        @if (Model != null && Model.Any() && ViewBag.TotalPages > 1)
+                        {
+                            <nav aria-label="Product pagination" class="mt-5">
+                                <ul class="pagination justify-content-center">
+                                    <li class="page-item @(ViewBag.Page == 1 ? "disabled" : "")">
+                                        <a class="page-link" 
+                                           href="@Url.Action("Index", "Explore", new { 
+                                               page = ViewBag.Page - 1, 
+                                               search = ViewBag.SearchTerm, 
+                                               category = ViewBag.SelectedCategory,
+                                               maxPrice = ViewBag.MaxPrice,
+                                               sizes = ViewBag.SelectedSizes,
+                                               brands = ViewBag.SelectedBrands,
+                                               colors = ViewBag.SelectedColors,
+                                               rating = ViewBag.SelectedRating,
+                                               sortBy = ViewBag.SortBy
+                                           })">
+                                            Previous
+                                        </a>
+                                    </li>
+                                    
+                                    @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                                    {
+                                        <li class="page-item @(i == ViewBag.Page ? "active" : "")">
+                                            <a class="page-link" 
+                                               href="@Url.Action("Index", "Explore", new { 
+                                                   page = i, 
+                                                   search = ViewBag.SearchTerm, 
+                                                   category = ViewBag.SelectedCategory,
+                                                   maxPrice = ViewBag.MaxPrice,
+                                                   sizes = ViewBag.SelectedSizes,
+                                               brands = ViewBag.SelectedBrands,
+                                               colors = ViewBag.SelectedColors,
+                                               rating = ViewBag.SelectedRating,
+                                               sortBy = ViewBag.SortBy
+                                               })">
+                                                @i
+                                            </a>
+                                        </li>
+                                    }
+                                    
+                                    <li class="page-item @(ViewBag.Page == ViewBag.TotalPages ? "disabled" : "")">
+                                        <a class="page-link" 
+                                           href="@Url.Action("Index", "Explore", new { 
+                                               page = ViewBag.Page + 1, 
+                                               search = ViewBag.SearchTerm, 
+                                               category = ViewBag.SelectedCategory,
+                                               maxPrice = ViewBag.MaxPrice,
+                                               sizes = ViewBag.SelectedSizes,
+                                               brands = ViewBag.SelectedBrands,
+                                               colors = ViewBag.SelectedColors,
+                                               rating = ViewBag.SelectedRating,
+                                               sortBy = ViewBag.SortBy
+                                           })">
+                                            Next
+                                        </a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>

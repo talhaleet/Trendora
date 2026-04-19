@@ -1,0 +1,116 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+
+
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+<div class="management-section" id="ordersSection">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-shopping-cart"></i>
+            Order Management
+        </h2>
+        <button class="close-section" onclick="hideSection('ordersSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="table-header">
+        <h5 class="mb-0">All Orders (@totalOrders)</h5>
+        <div class="search-box">
+            <input type="text" id="orderSearch" class="form-control form-control-sm"
+                   placeholder="Search orders...">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <div class="scrollable-table">
+        <table class="table data-table" id="ordersTable">
+            <thead>
+                <tr>
+                    <th>Order #</th>
+                    <th>Customer</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var o in allOrders)
+                {
+                    <tr>
+                        <td><strong>#@o.OrderNumber</strong></td>
+                        <td>@(o.Customer?.FullName ?? "N/A")</td>
+                        <td class="fw-bold">Rs @o.Total.ToString("N2")</td>
+                        <td>
+                            <span class="status-badge @GetStatusClass(o.Status)">
+                                @o.Status
+                            </span>
+                        </td>
+                        <td>@o.OrderDate.ToString("MMM dd, yyyy")</td>
+                        <td>
+                            <div class="dropdown">
+                                <button class="btn btn-sm btn-outline-primary dropdown-toggle"
+                                        type="button" data-bs-toggle="dropdown">
+                                    Update
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#" onclick="updateOrderStatus(@o.OrderId, 'Pending')">Pending</a></li>
+                                    <li><a class="dropdown-item" href="#" onclick="updateOrderStatus(@o.OrderId, 'Processing')">Processing</a></li>
+                                    <li><a class="dropdown-item" href="#" onclick="updateOrderStatus(@o.OrderId, 'Shipped')">Shipped</a></li>
+                                    <li><a class="dropdown-item" href="#" onclick="updateOrderStatus(@o.OrderId, 'Delivered')">Delivered</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" href="#" onclick="updateOrderStatus(@o.OrderId, 'Cancelled')">Cancel</a></li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+@functions {
+    public string GetStatusClass(string status)
+    {
+        return status switch
+        {
+            "Pending" => "status-pending",
+            "Processing" => "status-processing",
+            "Shipped" => "status-shipped",
+            "Delivered" => "status-delivered",
+            "Cancelled" => "status-cancelled",
+            _ => "bg-secondary"
+        };
+    }
+}

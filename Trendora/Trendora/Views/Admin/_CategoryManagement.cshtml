@@ -1,0 +1,151 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+
+
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+<div class="management-section" id="categoriesSection">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-tags"></i>
+            Category Management
+        </h2>
+        <button class="close-section" onclick="hideSection('categoriesSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Add Category Form -->
+    <div class="form-section active" id="addCategoryForm">
+        <h5 class="fw-bold mb-3">Add New Category</h5>
+        <form class="row g-3" id="addCategoryFormSubmit" method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            <div class="col-md-6 col-12">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" name="Name" required>
+            </div>
+
+            <div class="col-md-6 col-12">
+                <label class="form-label">Is Active?</label>
+                <select class="form-select" name="IsActive" required>
+                    <option value="true">Active</option>
+                    <option value="false">Inactive</option>
+                </select>
+            </div>
+
+            <div class="col-md-4 col-6">
+                <label class="form-label">Is New?</label>
+                <select class="form-select" name="IsNew">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </div>
+
+            <div class="col-md-4 col-6">
+                <label class="form-label">Is Sale?</label>
+                <select class="form-select" name="IsSale">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Description</label>
+                <textarea class="form-control" name="Description" rows="3" required></textarea>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Category Image</label>
+                <input type="file" class="form-control" name="ImageFile" accept="image/*">
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-success w-100 py-2">
+                    <i class="fas fa-plus me-2"></i>Add Category
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Categories Table -->
+    <div class="table-header mt-4">
+        <h5 class="mb-0">All Categories (@totalCategories)</h5>
+        <div class="search-box">
+            <input type="text" id="categorySearch" class="form-control form-control-sm"
+                   placeholder="Search categories...">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <div class="scrollable-table">
+        <table class="table data-table" id="categoriesTable">
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Products</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in allCategories)
+                {
+                    <tr>
+                        <td>
+                            @if (!string.IsNullOrEmpty(c.ImagePath))
+                            {
+                                <img src="@c.ImagePath" width="40" height="40" class="rounded" alt="@c.Name">
+                            }
+                        </td>
+                        <td>@c.Name</td>
+                        <td>@c.ProductQuantity</td>
+                        <td>
+                            <span class="badge @(c.IsActive ? "bg-success" : "bg-danger")">
+                                @(c.IsActive ? "Active" : "Inactive")
+                            </span>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary" onclick="editCategory(@c.CategoryId)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-danger" onclick="deleteCategory(@c.CategoryId)">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

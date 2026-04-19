@@ -1,0 +1,335 @@
+﻿
+<div class="order-notifications-container">
+    <div class="notification-badge d-none" id="notificationBadge">
+        <span id="notificationCount">0</span>
+    </div>
+
+    <div class="dropdown position-relative">
+        <button class="btn btn-link nav-link" type="button" id="notificationDropdown"
+                data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-bell"></i>
+        </button>
+
+        <div class="dropdown-menu dropdown-menu-end notification-dropdown"
+             aria-labelledby="notificationDropdown">
+            <div class="notification-header">
+                <h6 class="mb-0">Recent Orders</h6>
+                <button class="btn btn-sm btn-link p-0" onclick="markAllAsRead()">
+                    Mark all read
+                </button>
+            </div>
+
+            <div class="notification-list" id="notificationList">
+                <!-- Notifications will be added here dynamically -->
+                <div class="empty-notifications text-center py-3">
+                    <i class="fas fa-bell-slash fa-2x text-muted mb-2"></i>
+                    <p class="text-muted mb-0">No new orders</p>
+                </div>
+            </div>
+
+            <div class="notification-footer">
+                <a href="/Admin#orders" class="btn btn-sm btn-outline-primary w-100">
+                    View All Orders
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .notification-badge {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        background-color: #dc3545;
+        color: white;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1000;
+    }
+
+    .notification-dropdown {
+        width: 350px;
+        max-height: 500px;
+        overflow-y: auto;
+        z-index: 1050;
+    }
+
+    .notification-header {
+        padding: 15px;
+        border-bottom: 1px solid #dee2e6;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .notification-item {
+        padding: 12px 15px;
+        border-bottom: 1px solid #f8f9fa;
+        cursor: pointer;
+        transition: background-color 0.2s;
+    }
+
+        .notification-item:hover {
+            background-color: #f8f9fa;
+        }
+
+        .notification-item.unread {
+            background-color: #f0f9ff;
+            border-left: 3px solid #007bff;
+        }
+
+        .notification-item .notification-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .notification-item .notification-message {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .notification-item .notification-time {
+            font-size: 12px;
+            color: #888;
+            margin-top: 5px;
+        }
+
+    .notification-footer {
+        padding: 10px 15px;
+        border-top: 1px solid #dee2e6;
+    }
+
+    .empty-notifications {
+        color: #999;
+    }
+</style>
+
+
+@* Views/Shared/AdminScripts.cshtml *@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+
+<script>
+    // SignalR Connection for Real-time Notifications
+    $(document).ready(function() {
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/notificationHub")
+            .withAutomaticReconnect()
+            .build();
+
+        let notifications = JSON.parse(localStorage.getItem('adminNotifications') || '[]');
+        updateNotificationBadge();
+
+        // Start connection
+        connection.start().then(function () {
+            console.log('SignalR Connected');
+        }).catch(function (err) {
+            console.error('SignalR Connection Error: ', err.toString());
+        });
+
+        // Listen for order notifications
+        connection.on("ReceiveOrderNotification", function (orderData) {
+            console.log('New order notification:', orderData);
+
+            // Add to notifications array
+            const notification = {
+                id: Date.now(),
+                type: 'order',
+                title: 'New Order #' + orderData.orderNumber,
+                message: orderData.message,
+                data: orderData,
+                timestamp: new Date().toISOString(),
+                read: false
+            };
+
+            notifications.unshift(notification);
+            if (notifications.length > 50) {
+                notifications = notifications.slice(0, 50);
+            }
+
+            // Save to localStorage
+            localStorage.setItem('adminNotifications', JSON.stringify(notifications));
+
+            // Update UI
+            updateNotificationBadge();
+            addNotificationToUI(notification);
+
+            // Show toast notification
+            showOrderToast(orderData);
+        });
+
+        // Listen for general announcements
+        connection.on("ReceiveAnnouncement", function (message) {
+            showToast('Announcement', message, 'info');
+        });
+
+        // Update notification badge
+        function updateNotificationBadge() {
+            const unreadCount = notifications.filter(n => !n.read).length;
+            const badge = $('#notificationBadge');
+            const countSpan = $('#notificationCount');
+
+            countSpan.text(unreadCount);
+
+            if (unreadCount > 0) {
+                badge.removeClass('d-none');
+            } else {
+                badge.addClass('d-none');
+            }
+        }
+
+        // Add notification to dropdown UI
+        function addNotificationToUI(notification) {
+            const notificationList = $('#notificationList');
+            const emptyMessage = notificationList.find('.empty-notifications');
+
+            if (emptyMessage.length) {
+                emptyMessage.remove();
+            }
+
+            const notificationItem = `
+                <div class="notification-item ${notification.read ? '' : 'unread'}"
+                     data-id="${notification.id}"
+                     onclick="viewOrder(${notification.data.orderId})">
+                    <div class="notification-title">
+                        <i class="fas fa-shopping-cart text-primary me-2"></i>
+                        ${notification.title}
+                    </div>
+                    <div class="notification-message small text-muted mb-1">
+                        ${notification.message}
+                    </div>
+                    <div class="notification-time">
+                        <i class="far fa-clock me-1"></i>
+                        Just now
+                    </div>
+                </div>
+            `;
+
+            notificationList.prepend(notificationItem);
+        }
+
+        // Load existing notifications on page load
+        function loadNotifications() {
+            const notificationList = $('#notificationList');
+            notificationList.empty();
+
+            if (notifications.length === 0) {
+                notificationList.html(`
+                    <div class="empty-notifications text-center py-3">
+                        <i class="fas fa-bell-slash fa-2x text-muted mb-2"></i>
+                        <p class="text-muted mb-0">No new orders</p>
+                    </div>
+                `);
+                return;
+            }
+
+            notifications.forEach(notification => {
+                const timeAgo = getTimeAgo(notification.timestamp);
+                const notificationItem = `
+                    <div class="notification-item ${notification.read ? '' : 'unread'}"
+                         data-id="${notification.id}"
+                         onclick="viewOrder(${notification.data.orderId})">
+                        <div class="notification-title">
+                            <i class="fas fa-shopping-cart text-primary me-2"></i>
+                            ${notification.title}
+                        </div>
+                        <div class="notification-message small text-muted mb-1">
+                            ${notification.message}
+                        </div>
+                        <div class="notification-time">
+                            <i class="far fa-clock me-1"></i>
+                            ${timeAgo}
+                        </div>
+                    </div>
+                `;
+                notificationList.append(notificationItem);
+            });
+        }
+
+        // Helper function to format time
+        function getTimeAgo(timestamp) {
+            const date = new Date(timestamp);
+            const now = new Date();
+            const seconds = Math.floor((now - date) / 1000);
+
+            if (seconds < 60) return 'Just now';
+            if (seconds < 3600) return Math.floor(seconds / 60) + ' minutes ago';
+            if (seconds < 86400) return Math.floor(seconds / 3600) + ' hours ago';
+            return Math.floor(seconds / 86400) + ' days ago';
+        }
+
+        // Show toast notification for new orders
+        function showOrderToast(orderData) {
+            const toastHtml = `
+                <div class="toast align-items-center text-bg-primary border-0"
+                     role="alert" aria-live="assertive" aria-atomic="true">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            <i class="fas fa-shopping-cart me-2"></i>
+                            <strong>New Order #${orderData.orderNumber}</strong><br>
+                            <small>${orderData.customerName} - $${orderData.totalAmount.toFixed(2)}</small>
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto"
+                                data-bs-dismiss="toast" aria-label="Close"></button>
+                    </div>
+                </div>
+            `;
+
+            $('.toast-container').append(toastHtml);
+            const toast = new bootstrap.Toast($('.toast-container .toast:last-child')[0]);
+            toast.show();
+
+            // Remove toast after it's hidden
+            $('.toast').on('hidden.bs.toast', function () {
+                $(this).remove();
+            });
+        }
+
+        // Initialize
+        loadNotifications();
+
+        // Handle dropdown show/hide
+        $('#notificationDropdown').on('shown.bs.dropdown', function() {
+            // Mark all notifications as read when dropdown is opened
+            notifications.forEach(n => n.read = true);
+            localStorage.setItem('adminNotifications', JSON.stringify(notifications));
+            updateNotificationBadge();
+            $('.notification-item').removeClass('unread');
+        });
+    });
+
+    // Global function to view order details
+    function viewOrder(orderId) {
+        // Scroll to orders section and highlight the order
+        window.location.hash = 'orders';
+
+        // You can add additional logic here to highlight the specific order
+        // For example, add a class to the specific order row
+        setTimeout(() => {
+            const orderRow = $(`tr[data-order-id="${orderId}"]`);
+            if (orderRow.length) {
+                orderRow.addClass('table-info');
+                setTimeout(() => {
+                    orderRow.removeClass('table-info');
+                }, 3000);
+            }
+        }, 500);
+    }
+
+    // Mark all notifications as read
+    function markAllAsRead() {
+        const notifications = JSON.parse(localStorage.getItem('adminNotifications') || '[]');
+        notifications.forEach(n => n.read = true);
+        localStorage.setItem('adminNotifications', JSON.stringify(notifications));
+
+        $('.notification-item').removeClass('unread');
+        $('#notificationBadge').addClass('d-none');
+    }
+</script>

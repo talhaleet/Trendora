@@ -1,0 +1,17 @@
+﻿@model IEnumerable<Trendora.Models.Product>
+
+<title>New Arrivals</title>
+<link rel="stylesheet" href="~/css/explore.css">
+
+<vc:hero-section title="Explore Our New Collection" discription="Find your perfect style from new arrivals products"></vc:hero-section>
+@Html.Partial("_MobileFilterBtn")
+@Html.Partial("_FilterSection")
+@Html.Partial("_MobileOfscan")
+@Html.Partial("_Loader")
+@Html.AntiForgeryToken()
+
+@section ExploreScript {
+    <partial name="ExploreScripts.cshtml" />
+}
+
+

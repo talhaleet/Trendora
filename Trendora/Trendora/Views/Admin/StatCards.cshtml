@@ -1,0 +1,99 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+
+<div class="stats-grid">
+    <div class="stat-card primary fade-in">
+        <div class="stat-content">
+            <div class="stat-numbers">
+                <h3>@totalProducts</h3>
+                <p>Total Products</p>
+            </div>
+            <div class="stat-icon">
+                <i class="fas fa-box"></i>
+            </div>
+        </div>
+        <div class="stat-trend">
+            <i class="fas fa-chart-line text-success"></i>
+            <span class="text-success">+12% this month</span>
+        </div>
+    </div>
+
+    <div class="stat-card success fade-in">
+        <div class="stat-content">
+            <div class="stat-numbers">
+                <h3>@totalOrders</h3>
+                <p>Total Orders</p>
+            </div>
+            <div class="stat-icon">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+        <div class="stat-trend">
+            <i class="fas fa-chart-line text-success"></i>
+            <span class="text-success">+8% this month</span>
+        </div>
+    </div>
+
+    <div class="stat-card info fade-in">
+        <div class="stat-content">
+            <div class="stat-numbers">
+                <h3>@totalCustomers</h3>
+                <p>Active Customers</p>
+            </div>
+            <div class="stat-icon">
+                <i class="fas fa-users"></i>
+            </div>
+        </div>
+        <div class="stat-trend">
+            <i class="fas fa-chart-line text-success"></i>
+            <span class="text-success">+15% this month</span>
+        </div>
+    </div>
+
+    <div class="stat-card warning fade-in">
+        <div class="stat-content">
+            <div class="stat-numbers">
+                <h3>Rs @totalRevenue.ToString("N0")</h3>
+                <p>Total Revenue</p>
+            </div>
+            <div class="stat-icon">
+                <i class="fas fa-rupee-sign"></i>
+            </div>
+        </div>
+        <div class="stat-trend">
+            <i class="fas fa-chart-line text-success"></i>
+            <span class="text-success">+22% this month</span>
+        </div>
+    </div>
+</div>

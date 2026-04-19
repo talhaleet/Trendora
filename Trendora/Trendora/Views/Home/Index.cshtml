@@ -1,0 +1,16 @@
+﻿@model Trendora.Models.ViewModels.HomeViewModel
+<link rel="stylesheet" href="~/css/index.css">
+
+@Html.Partial("HomeHeroSection");
+@Html.Partial("HomeCategorySection");
+<vc:featured-products Products="@(Model.FeaturedProducts.ToList())" title="Featured Products"></vc:featured-products>
+@Html.Partial("AdvertisementSection");
+<vc:featured-products Products="@(Model.TrendingProducts.ToList())" title="Trending Products"></vc:featured-products>
+
+
+
+
+
+
+
+

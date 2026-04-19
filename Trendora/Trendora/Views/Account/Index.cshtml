@@ -1,0 +1,158 @@
+﻿@model Trendora.Models.Customer
+@{
+    ViewData["Title"] = "My Account";
+    var customerOrders = ViewBag.CustomerOrders as List<Trendora.Models.Order> ?? new List<Trendora.Models.Order>();
+}
+<link rel="stylesheet" href="~/css/Profile.css">
+<body>
+    <div class="container mt-5 mb-5">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @TempData["SuccessMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                @TempData["ErrorMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <h2 class="fw-bold mb-4 text-center">My Account</h2>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="profile-card text-center">
+                    @{
+                        var profileImageUrl = string.IsNullOrEmpty(Model.ProfileImgPath)
+                        ? "https://cdn-icons-png.flaticon.com/512/149/149071.png"
+                        : Url.Content("~" + Model.ProfileImgPath);
+                    }
+                    <img id="profileImgPreview"
+                         src="@profileImageUrl"
+                         class="profile-pic mb-3"
+                         alt="Profile Picture"
+                         onerror="this.src='https://cdn-icons-png.flaticon.com/512/149/149071.png'">
+
+                    <form asp-action="UpdateProfileImage" method="post" enctype="multipart/form-data" id="profileImageForm">
+                        @Html.AntiForgeryToken()
+                        <input type="file" class="form-control" id="profileImgInput" name="profileImage" accept="image/*">
+                        <small class="text-muted">Max file size: 5MB. Allowed: JPG, JPEG, PNG, GIF</small>
+                    </form>
+
+                    <h5 class="fw-bold mt-3" id="usernameDisplay">@Model.FullName</h5>
+                    <p class="text-muted" id="emailDisplay">@Model.Email</p>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="profile-card">
+                    <h5 class="fw-bold mb-3">Personal Information</h5>
+
+                    <form asp-action="UpdateProfile" method="post" id="accountForm">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="Id" value="@Model.Id" />
+                        <input type="hidden" name="ProfileImgPath" value="@Model.ProfileImgPath" />
+
+                        <div class="row mb-3">
+                            <div class="col">
+                                <label class="form-label">Full Name</label>
+                                <input name="FullName" type="text" class="form-control" value="@Model.FullName" required>
+                            </div>
+                            <div class="col">
+                                <label class="form-label">Email</label>
+                                <input name="Email" type="email" class="form-control" value="@Model.Email" required readonly>
+                                <small class="text-muted">Email cannot be changed</small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input name="PhoneNumber" type="text" class="form-control" value="@Model.PhoneNumber">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Address</label>
+                            <textarea name="Address" class="form-control" rows="3">@Model.Address</textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-dark w-100 mt-2">Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="orders-table mt-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="fw-bold mb-0">Order History</h5>
+                <span class="badge bg-primary">@customerOrders.Count Orders</span>
+            </div>
+
+            @if (customerOrders.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Order #</th>
+                                <th>Date</th>
+                                <th>Total</th>
+                                <th>Payment Method</th>
+                                <th>Status</th>
+                              
+                            </tr>
+                        </thead>
+                        <tbody id="orderHistory">
+                            @foreach (var order in customerOrders)
+                            {
+                                <tr>
+                                    <td>
+                                   
+                                
+                                        <a class="text-decoration-none">
+                                            #@order.OrderNumber
+                                        </a>
+                                    </td>
+                                    <td>@order.OrderDate.ToString("dd MMM yyyy")</td>
+                                    <td class="fw-bold">$@order.Total.ToString("0.00")</td>
+                                    <td>@order.PaymentMethod</td>
+                                    <td>
+                                        @{
+                                            var statusBadgeClass = order.Status.ToLower() switch
+                                            {
+                                                "pending" => "bg-warning",
+                                                "processing" => "bg-info",
+                                                "shipped" => "bg-primary",
+                                                "delivered" => "bg-success",
+                                                "cancelled" => "bg-danger",
+                                                _ => "bg-secondary"
+                                            };
+                                        }
+                                        <span class="badge @statusBadgeClass">@order.Status</span>
+                                    </td>
+                                    
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5 border rounded bg-light">
+                    <i class="fas fa-shopping-bag fa-3x text-muted mb-3"></i>
+                    <h5 class="text-muted">No Orders Yet</h5>
+                    <p class="text-muted">You haven't placed any orders yet.</p>
+                    <a href="/Explore" class="btn btn-dark mt-2">
+                        <i class="fas fa-shopping-cart"></i> Start Shopping
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+
+     <script src="~/js/Profile.js"></script>
+</body>

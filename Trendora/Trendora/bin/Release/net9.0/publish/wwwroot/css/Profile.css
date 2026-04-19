@@ -1,0 +1,159 @@
+﻿.navbar-brand {
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #6c757d;
+}
+
+    .footer-links a:hover {
+        color: #000;
+    }
+
+.rating {
+    color: #ffc107;
+}
+
+.newsletter-section {
+    background-color: #fff;
+    padding: 60px 0;
+}
+
+.footer-section {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+.footer-heading {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    .footer-links a {
+        color: #aaa;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+        .footer-links a:hover {
+            color: #fff;
+        }
+
+.payment-icons {
+    font-size: 2rem;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.social-icons {
+    font-size: 1.5rem;
+    margin-right: 15px;
+    color: #aaa;
+    transition: color 0.3s;
+}
+
+    .social-icons:hover {
+        color: #fff;
+    }
+
+.copyright {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+body {
+    background-color: #f5f6f8;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.profile-pic {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #212121;
+}
+
+.btn-save {
+    background: #212121;
+    color: #fff;
+}
+
+    .btn-save:hover {
+        background: #111;
+    }
+
+.orders-table {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+th {
+    background: #212121;
+    color: white;
+}
+
+.profile-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007bff;
+}
+
+.btn-save {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+    .btn-save:hover {
+        background: #0056b3;
+        color: white;
+    }
+
+.orders-table {
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}

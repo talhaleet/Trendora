@@ -1,0 +1,115 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+
+
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+
+<div class="management-section" id="productsSection">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-box"></i>
+            Product Management
+        </h2>
+        <button class="close-section" onclick="hideSection('productsSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="table-header">
+        <h5 class="mb-0">All Products (@totalProducts)</h5>
+        <div class="search-box">
+            <input type="text" id="productSearch" class="form-control form-control-sm"
+                   placeholder="Search products...">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <div class="scrollable-table">
+        <table class="table data-table" id="productsTable">
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var p in Model)
+                {
+                    <tr>
+                        <td>
+                            @if (!string.IsNullOrEmpty(p.ImagePath))
+                            {
+                                <img src="@p.ImagePath" width="40" height="40" class="rounded" alt="@p.Name">
+                            }
+                        </td>
+                        <td>@p.Name</td>
+                        <td>@p.CategoryName</td>
+                        <td class="fw-bold">Rs @p.Price.ToString("N2")</td>
+                        <td>
+                            <span class="@(p.Quantity > 10 ? "text-success" : p.Quantity > 0 ? "text-warning" : "text-danger")">
+                                @p.Quantity
+                            </span>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary edit-btn"
+                                    data-product-id="@p.ProductId"
+                                    data-name="@p.Name"
+                                    data-category-id="@p.CategoryId"
+                                    data-brand="@p.Brand"
+                                    data-price="@p.Price"
+                                    data-original-price="@p.OriginalPrice"
+                                    data-color="@p.Color"
+                                    data-gender="@p.Gender"
+                                    data-quantity="@p.Quantity"
+                                    data-rating="@p.Rating"
+                                    data-size="@(p.Size ?? "")"
+                                    data-isnew="@p.IsNew.ToString().ToLower()"
+                                    data-issale="@p.IsSale.ToString().ToLower()"
+                                    data-description="@Html.Raw(HttpUtility.JavaScriptStringEncode(p.Description ?? ""))"
+                                    data-image="@(p.ImagePath ?? "")">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn btn-sm btn-outline-danger" onclick="deleteProduct(@p.ProductId)">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

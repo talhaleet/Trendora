@@ -1,0 +1,49 @@
+﻿@model Trendora.Models.ViewModels.HomeViewModel
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Shop by Category</h2>
+        <div class="categories-container">
+            <button class="scroll-buttons scroll-left d-none d-md-block" id="scrollLeft">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="categories-track" id="categoriesTrack">
+                @if (Model.AllCategories != null && Model.AllCategories.Any())
+                {
+                    foreach (var category in Model.AllCategories)
+                    {
+                        <div class="category-card shadow-sm">
+                            <img src="@(string.IsNullOrEmpty(category.ImagePath)
+                                                                                                              ? "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=600&q=80"
+                                                                                                              : category.ImagePath)"
+                         class="card-img-top category-img"
+                         alt="@category.Name">
+
+                            <div class="card-body text-center p-4">
+                                <h4 class="card-title">@category.Name</h4>
+                                <p class="card-text">@category.Description</p>
+
+
+
+
+                                <a href="/Explore/Category/@category.Name" class="btn btn-outline-dark">Shop Now</a>
+                            </div>
+                        </div>
+                                }
+                }
+                else
+                {
+                    <div class="col-12 text-center">
+                        <p>No categories available.</p>
+                    </div>
+                }
+            </div>
+
+            <button class="scroll-buttons scroll-right d-none d-md-block" id="scrollRight">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <div class="category-indicators" id="categoryIndicators"></div>
+        </div>
+    </div>
+</section>

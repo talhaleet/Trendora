@@ -1,0 +1,33 @@
+﻿@model IEnumerable<Trendora.Models.Product>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileFilterOffcanvas" aria-labelledby="mobileFilterOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title" id="mobileFilterOffcanvasLabel">
+            <i class="fas fa-filter me-2"></i> Filters
+        </h5>
+        <div>
+            <button type="button" class="btn btn-sm btn-outline-secondary me-2" id="mobileClearFilters">
+                Clear All
+            </button>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+    </div>
+    <div class="offcanvas-body">
+        <div class="mobile-filter-content">
+            @await Html.PartialAsync("_FilterPartial", new {
+            ActiveCategories = ViewBag.ActiveCategories,
+                        SelectedCategory = ViewBag.SelectedCategory,
+                        SelectedSizes = ViewBag.SelectedSizes,
+                        SelectedBrands = ViewBag.SelectedBrands,
+                        SelectedColors = ViewBag.SelectedColors,
+                        SelectedRating = ViewBag.SelectedRating,
+                        SortBy = ViewBag.SortBy,
+                        MaxPrice = ViewBag.MaxPrice
+                        })
+        </div>
+    </div>
+    <div class="offcanvas-footer border-top p-3">
+        <button type="button" class="btn btn-dark w-100" data-bs-dismiss="offcanvas" id="applyFiltersBtn">
+            <i class="fas fa-check me-2"></i> Apply Filters
+        </button>
+    </div>
+</div>

@@ -1,0 +1,1864 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_mobileofscan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_mobileofscan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_mobilefilterbtn.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_mobilefilterbtn.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_filtersection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_filtersection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_filterpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_filterpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\explore\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\explore\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\explore.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\explore.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\sale\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\sale\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\services\\idbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\services\\idbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\bg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\bg.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\chart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\chart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_welcomesection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_welcomesection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_ordertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_ordertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\home\\homecategorysection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\home\\homecategorysection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\home\\homeherosection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\home\\homeherosection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\requestmodels\\removeitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\requestmodels\\removeitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\requestmodels\\addtocartrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\requestmodels\\addtocartrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\trendora.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\trendora.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\editcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\quickactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\quickactions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\recentorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\recentorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_customertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_customertable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\statcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\statcards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\services\\realemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\services\\realemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\viewmodels\\contactviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\viewmodels\\contactviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_ordernotifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_ordernotifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\adminscripts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\adminscripts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_announcement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_announcement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_categorymanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_categorymanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_producttable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_producttable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\admin\\_updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\admin\\_updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\confirmorder.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\confirmorder.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\home\\advertisementsection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\home\\advertisementsection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\newarrivalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\newarrivalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\explorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\explorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\services\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\services\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\js\\profile.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\checkout\\confirmorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\checkout\\confirmorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\_loader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\_loader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\js\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\js\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\order.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\order.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\profile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\profile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\contact.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\css\\checkout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\css\\checkout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\viewmodels\\herosection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\viewmodels\\herosection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\viewmodels\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\viewmodels\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\models\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\models\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\components\\featuredproducts\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\components\\featuredproducts\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\views\\shared\\components\\herosection\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\views\\shared\\components\\herosection\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\components\\featuredproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\components\\featuredproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\components\\herosectionviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\components\\herosectionviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\Temp\\tmp60EF.tmp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\wwwroot\\logs\\logger.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\wwwroot\\logs\\logger.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\services\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\services\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\services\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trendora_DB/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128035413_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024702_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024521_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128022345_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\migrations\\20251206142754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\migrations\\20251206142754_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\areas\\identity\\pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\areas\\identity\\pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|c:\\users\\admin\\onedrive\\desktop\\myweb\\trendora\\trendora\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{97D19BE8-E6EC-47C9-BA43-966115EAF5EB}|Trendora\\Trendora.csproj|solutionrelative:trendora\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_FilterPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_FilterPartial.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_FilterPartial.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_FilterPartial.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_FilterPartial.cshtml",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAAAABAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T03:20:19.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_FilterSection.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_FilterSection.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_FilterSection.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_FilterSection.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_FilterSection.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T22:43:58.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_MobileFilterBtn.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_MobileFilterBtn.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_MobileFilterBtn.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_MobileFilterBtn.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_MobileFilterBtn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T22:40:55.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_MobileOfscan.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_MobileOfscan.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_MobileOfscan.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_MobileOfscan.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_MobileOfscan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T22:45:53.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Explore\\index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Explore\\index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Explore\\index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Explore\\index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T18:06:27.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "cart.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\cart.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\cart.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\cart.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\cart.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-12T08:05:34.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "explore.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\explore.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\explore.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\explore.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\explore.css",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEUBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-22T03:08:07.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Sale\\index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Sale\\index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Sale\\index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Sale\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T18:44:39.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "admin.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\admin.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\admin.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\admin.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\admin.css",
+              "ViewState": "AgIAAKkEAAAAAAAAAAAgwLIEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-21T19:08:13.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T16:53:21.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAP0BAAAAAAAAAAAiwAsCAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-28T23:57:13.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:18:00.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Trendora\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\appsettings.Development.json",
+              "RelativeToolTip": "Trendora\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T05:26:22.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\IDbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Trendora\\Services\\IDbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\IDbConnectionFactory.cs",
+              "RelativeToolTip": "Trendora\\Services\\IDbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:19:44.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Trendora\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:02:37.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T19:22:46.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Interfaces\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\ICustomerRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Interfaces\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T02:52:40.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "bg.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\bg.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\bg.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\bg.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\bg.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-28T05:32:15.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Chart.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\Chart.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\Chart.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\Chart.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\Chart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:21:49.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_WelComeSection.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_WelComeSection.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_WelComeSection.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_WelComeSection.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_WelComeSection.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:16:40.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_OrderTable.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_OrderTable.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_OrderTable.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_OrderTable.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_OrderTable.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:46:13.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_AddProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_AddProduct.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_AddProduct.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_AddProduct.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_AddProduct.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAHUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:26:45.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeCategorySection.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\HomeCategorySection.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Home\\HomeCategorySection.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\HomeCategorySection.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Home\\HomeCategorySection.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T00:44:53.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeHeroSection.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\HomeHeroSection.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Home\\HomeHeroSection.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\HomeHeroSection.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Home\\HomeHeroSection.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T00:47:10.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T03:27:33.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddToCartRequest.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\RequestModels\\AddToCartRequest.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\RequestModels\\AddToCartRequest.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\RequestModels\\AddToCartRequest.cs",
+              "RelativeToolTip": "Trendora\\Models\\RequestModels\\AddToCartRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:17:46.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T19:17:00.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Trendora.csproj",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Trendora.csproj",
+              "RelativeDocumentMoniker": "Trendora\\Trendora.csproj",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Trendora.csproj",
+              "RelativeToolTip": "Trendora\\Trendora.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-05T16:03:33.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RemoveItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\RequestModels\\RemoveItemRequest.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\RequestModels\\RemoveItemRequest.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\RequestModels\\RemoveItemRequest.cs",
+              "RelativeToolTip": "Trendora\\Models\\RequestModels\\RemoveItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:02:09.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T02:48:20.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Program.cs",
+              "RelativeDocumentMoniker": "Trendora\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Program.cs",
+              "RelativeToolTip": "Trendora\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwJEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:38:25.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\appsettings.json",
+              "RelativeDocumentMoniker": "Trendora\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\appsettings.json",
+              "RelativeToolTip": "Trendora\\appsettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T19:30:32.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Contact\\index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Contact\\index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Contact\\index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Contact\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T18:37:43.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\index.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\index.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\index.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\index.css",
+              "ViewState": "AgIAADcAAAAAAAAAAAAtwEMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-26T04:40:31.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RecentOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\RecentOrders.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\RecentOrders.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\RecentOrders.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\RecentOrders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:22:50.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_CustomerTable.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_CustomerTable.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_CustomerTable.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_CustomerTable.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_CustomerTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:48:47.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T23:15:55.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QuickActions.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\QuickActions.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\QuickActions.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\QuickActions.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\QuickActions.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:20:30.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\EditCategory.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\EditCategory.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\EditCategory.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\EditCategory.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:57:27.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StatCards.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\StatCards.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\StatCards.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\StatCards.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\StatCards.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:18:36.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RealEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\RealEmailSender.cs",
+              "RelativeDocumentMoniker": "Trendora\\Services\\RealEmailSender.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\RealEmailSender.cs",
+              "RelativeToolTip": "Trendora\\Services\\RealEmailSender.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:15:01.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_OrderNotifications.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_OrderNotifications.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_OrderNotifications.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_OrderNotifications.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_OrderNotifications.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T04:08:50.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:37:18.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ContactViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\ContactViewModel.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\ViewModels\\ContactViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\ContactViewModel.cs",
+              "RelativeToolTip": "Trendora\\Models\\ViewModels\\ContactViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:13:39.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:37:07.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "Trendora\\Hubs\\NotificationHub.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "Trendora\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:33:31.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminScripts.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\AdminScripts.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\AdminScripts.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\AdminScripts.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\AdminScripts.cshtml",
+              "ViewState": "AgIAAI4CAAAAAAAAAAAQwKMCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T04:07:29.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Announcement.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_Announcement.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_Announcement.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_Announcement.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_Announcement.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAjwCAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:28:40.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_CategoryManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_CategoryManagement.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_CategoryManagement.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_CategoryManagement.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_CategoryManagement.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:30:26.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ProductTable.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_ProductTable.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_ProductTable.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_ProductTable.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_ProductTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:24:37.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_UpdateProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_UpdateProduct.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Admin\\_UpdateProduct.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Admin\\_UpdateProduct.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Admin\\_UpdateProduct.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T03:25:07.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ConfirmOrder.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\ConfirmOrder.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\ConfirmOrder.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\ConfirmOrder.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\ConfirmOrder.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-13T17:11:50.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AdvertisementSection.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\AdvertisementSection.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Home\\AdvertisementSection.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Home\\AdvertisementSection.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Home\\AdvertisementSection.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T00:46:06.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "NewArrivalsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\NewArrivalsController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\NewArrivalsController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\NewArrivalsController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\NewArrivalsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:37:34.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SaleController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\SaleController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\SaleController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\SaleController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\SaleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0BAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T21:53:48.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:05:19.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ExploreController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\ExploreController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\ExploreController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\ExploreController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\ExploreController.cs",
+              "ViewState": "AgIAAFoBAAAAAAAAAAAYwHEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:39:39.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Trendora\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Trendora\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:36:58.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Repositories\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T15:57:22.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Cart.cs",
+              "RelativeToolTip": "Trendora\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T15:59:13.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\CartItem.cs",
+              "RelativeToolTip": "Trendora\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA9wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:55:56.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Category.cs",
+              "RelativeToolTip": "Trendora\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:01:07.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Customer.cs",
+              "RelativeToolTip": "Trendora\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:01:05.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Notification.cs",
+              "RelativeToolTip": "Trendora\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T23:42:24.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Order.cs",
+              "RelativeToolTip": "Trendora\\Models\\Order.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAewB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:00:14.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Product.cs",
+              "RelativeToolTip": "Trendora\\Models\\Product.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAADgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:54:18.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Trendora\\Services\\SqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "Trendora\\Services\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:20:53.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T16:34:34.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T16:03:16.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ConfirmOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Checkout\\ConfirmOrder.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Checkout\\ConfirmOrder.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Checkout\\ConfirmOrder.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Checkout\\ConfirmOrder.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAWwLMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T16:03:26.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Profile.js",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\Profile.js",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\js\\Profile.js",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\Profile.js",
+              "RelativeToolTip": "Trendora\\wwwroot\\js\\Profile.js",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwC8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-26T04:53:17.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "order.js",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\order.js",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\js\\order.js",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\order.js",
+              "RelativeToolTip": "Trendora\\wwwroot\\js\\order.js",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-26T04:48:53.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T23:00:51.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T23:00:47.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "_Loader.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_Loader.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\_Loader.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\_Loader.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\_Loader.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T22:47:15.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\index.js",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\js\\index.js",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\js\\index.js",
+              "RelativeToolTip": "Trendora\\wwwroot\\js\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-22T15:49:19.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Profile.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\Profile.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\Profile.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\Profile.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\Profile.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-28T23:57:32.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "order.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\order.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\order.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\order.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\order.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-13T16:59:38.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:34:52.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:07:07.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEBAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:49:31.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T04:30:26.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T05:04:40.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "checkout.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\checkout.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\checkout.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\checkout.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\checkout.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-23T04:24:51.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "contact.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\contact.css",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\css\\contact.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\css\\contact.css",
+              "RelativeToolTip": "Trendora\\wwwroot\\css\\contact.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-23T04:24:53.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "HeroSection.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\HeroSection.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\ViewModels\\HeroSection.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\HeroSection.cs",
+              "RelativeToolTip": "Trendora\\Models\\ViewModels\\HeroSection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T17:06:15.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Trendora\\Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:54:02.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\ViewModels\\CheckoutViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\ViewModels\\CheckoutViewModel.cs",
+              "RelativeToolTip": "Trendora\\Models\\ViewModels\\CheckoutViewModel.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADgvwMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:16:41.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:47:21.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Trendora\\Models\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Models\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "Trendora\\Models\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:24:51.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "FeaturedProductsViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Components\\FeaturedProductsViewComponent.cs",
+              "RelativeDocumentMoniker": "Trendora\\Components\\FeaturedProductsViewComponent.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Components\\FeaturedProductsViewComponent.cs",
+              "RelativeToolTip": "Trendora\\Components\\FeaturedProductsViewComponent.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAASwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T16:58:44.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "default.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\Components\\HeroSection\\default.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\Components\\HeroSection\\default.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\Components\\HeroSection\\default.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\Components\\HeroSection\\default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T16:56:12.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "default.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\Components\\FeaturedProducts\\default.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Views\\Shared\\Components\\FeaturedProducts\\default.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Views\\Shared\\Components\\FeaturedProducts\\default.cshtml",
+              "RelativeToolTip": "Trendora\\Views\\Shared\\Components\\FeaturedProducts\\default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T17:07:03.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "HeroSectionViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Components\\HeroSectionViewComponent.cs",
+              "RelativeDocumentMoniker": "Trendora\\Components\\HeroSectionViewComponent.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Components\\HeroSectionViewComponent.cs",
+              "RelativeToolTip": "Trendora\\Components\\HeroSectionViewComponent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAxwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T16:58:15.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "tmp60EF.tmp.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmp60EF.tmp.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\tmp60EF.tmp.cshtml",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmp60EF.tmp.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\tmp60EF.tmp.cshtml",
+              "ViewState": "AgIAACoGAAAAAAAAAAAmwDYGAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T21:43:47.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "logger.txt",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\Logs\\logger.txt",
+              "RelativeDocumentMoniker": "Trendora\\wwwroot\\Logs\\logger.txt",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\wwwroot\\Logs\\logger.txt",
+              "RelativeToolTip": "Trendora\\wwwroot\\Logs\\logger.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-05T16:13:56.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\Logger.cs",
+              "RelativeDocumentMoniker": "Trendora\\Services\\Logger.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\Logger.cs",
+              "RelativeToolTip": "Trendora\\Services\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:04:21.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\Helper.cs",
+              "RelativeDocumentMoniker": "Trendora\\Services\\Helper.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Services\\Helper.cs",
+              "RelativeToolTip": "Trendora\\Services\\Helper.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:05:30.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Trendora\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Trendora\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T21:53:52.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Trendora\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Trendora\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACkCAAAAAAAAAAAqwDsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:31:31.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "20251206142754_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Migrations\\20251206142754_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Trendora\\Migrations\\20251206142754_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Migrations\\20251206142754_InitialCreate.cs",
+              "RelativeToolTip": "Trendora\\Migrations\\20251206142754_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T14:27:54.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "dbo.AspNetUsers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trendora_DB/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trendora_DB/True/SqlTable/dbo.AspNetUsers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-05T14:58:10.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T02:49:26.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T21:03:40.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "AccessDenied.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:49:26.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Trendora\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Trendora\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-04T02:49:27.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:49:39.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:10:50.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAWwBQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:10:46.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "ResetPassword.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:10:14.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ForgotPassword.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeToolTip": "Trendora\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:04:40.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "20251128035413_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128035413_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128035413_Initial.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128035413_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128035413_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T03:54:14.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "20251128024702_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024702_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024702_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024702_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024702_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:47:02.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "20251128024521_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024521_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024521_Initial.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024521_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128024521_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:45:21.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "20251128022345_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128022345_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128022345_Initial.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128022345_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desktop\\.NET HomeWork\\Trendora\\Trendora\\Data\\Migrations\\20251128022345_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T02:23:46.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Trendora\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\Desktop\\MyWeb\\Trendora\\Trendora\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Trendora\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T04:14:01.259Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1140 @@
+@model IEnumerable<Trendora.Models.Product>
+<script>
+
+    let currentPage = @(ViewBag.Page ?? 1);
+    let currentFilters = {
+        search: '@Html.Raw(ViewBag.SearchTerm ?? "")',
+        category: '@Html.Raw(ViewBag.SelectedCategory ?? "")',
+        maxPrice: @(ViewBag.MaxPrice ?? 50000),
+        sizes: @Html.Raw(Json.Serialize(ViewBag.SelectedSizes as List<string> ?? new List<string>())),
+        brands: @Html.Raw(Json.Serialize(ViewBag.SelectedBrands as List<string> ?? new List<string>())),
+        colors: @Html.Raw(Json.Serialize(ViewBag.SelectedColors as List<string> ?? new List<string>())),
+        rating: @(ViewBag.SelectedRating ?? 0),
+        sortBy: '@(ViewBag.SortBy ?? "featured")'
+    };
+
+    // Store all product data for modals
+    let allProductData = {};
+
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Explore page loaded');
+
+        // Store initial product data from the page
+        storeInitialProductData();
+
+        // Initialize price slider display
+        updatePriceDisplay(currentFilters.maxPrice);
+
+        // Set up event listeners
+        setupEventListeners();
+
+        // If we have initial products, update UI state
+        if (@(Model?.Count() ?? 0) > 0) {
+            updateProductCount(@(Model?.Count() ?? 0));
+        }
+
+        // Create modals for initial products
+        createInitialModals();
+
+        // Initialize existing modals
+        initializeExistingModals();
+
+        // Initialize quantity controls for existing modals
+        initializeQuantityControls();
+    });
+
+    function storeInitialProductData() {
+        // Extract product data from initial page load
+        document.querySelectorAll('.product-card').forEach(card => {
+            const productId = card.querySelector('.btn-view-details')?.getAttribute('data-bs-target')?.replace('#productModal_', '');
+            if (productId) {
+                const title = card.querySelector('.card-title')?.textContent || '';
+                const brand = card.querySelector('.card-text.text-muted')?.textContent || '';
+                const priceText = card.querySelector('.price')?.textContent || '$0';
+                const price = parseFloat(priceText.replace('$', ''));
+
+                const originalPriceText = card.querySelector('.original-price del')?.textContent;
+                const originalPrice = originalPriceText ? parseFloat(originalPriceText.replace('$', '')) : 0;
+
+                const ratingText = card.querySelector('.rating .text-muted')?.textContent?.match(/\(([0-9.]+)\)/)?.[1] || '0';
+                const rating = parseFloat(ratingText);
+
+                const imagePath = card.querySelector('.product-img')?.src || '';
+                const isNew = !!card.querySelector('.product-badge:not(.sale-badge)');
+                const isSale = !!card.querySelector('.sale-badge');
+
+                allProductData[productId] = {
+                    productId: parseInt(productId),
+                    name: title,
+                    brand: brand,
+                    price: price,
+                    originalPrice: originalPrice,
+                    rating: rating,
+                    imagePath: imagePath,
+                    isNew: isNew,
+                    isSale: isSale,
+                    description: '', // Will be filled if available
+                    size: '', // Will be filled if available
+                    color: '', // Will be filled if available
+                    quantity: 10, // Default
+                    categoryName: '' // Will be filled if available
+                };
+            }
+        });
+
+        console.log('Stored initial product data:', allProductData);
+    }
+
+    function createInitialModals() {
+        // Create modals for all initial products
+        Object.values(allProductData).forEach(product => {
+            if (product.productId && !document.querySelector(`#productModal_${product.productId}`)) {
+                createProductModal(product);
+            }
+        });
+    }
+
+    function setupEventListeners() {
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const searchButton = document.getElementById('searchButton');
+
+        if (searchInput) {
+            let searchTimeout;
+            searchInput.addEventListener('input', function() {
+                clearTimeout(searchTimeout);
+                searchTimeout = setTimeout(() => {
+                    currentFilters.search = this.value;
+                    currentPage = 1;
+                    loadProductsWithFilters();
+                }, 500);
+            });
+
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    currentFilters.search = this.value;
+                    currentPage = 1;
+                    loadProductsWithFilters();
+                }
+            });
+        }
+
+        if (searchButton) {
+            searchButton.addEventListener('click', function() {
+                currentFilters.search = document.getElementById('searchInput').value;
+                currentPage = 1;
+                loadProductsWithFilters();
+            });
+        }
+
+        // Category filter (desktop)
+        document.querySelectorAll('.category-filter').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.category-filter').forEach(b => b.classList.remove('active-category'));
+                this.classList.add('active-category');
+                currentFilters.category = this.dataset.category || '';
+                currentPage = 1;
+                loadProductsWithFilters();
+            });
+        });
+
+        // Price slider
+        const priceSlider = document.getElementById('priceSlider');
+
+        if (priceSlider) {
+            let priceTimeout;
+            priceSlider.addEventListener('input', function() {
+                const value = parseInt(this.value);
+                updatePriceDisplay(value);
+
+                clearTimeout(priceTimeout);
+                priceTimeout = setTimeout(() => {
+                    currentFilters.maxPrice = value;
+                    currentPage = 1;
+                    loadProductsWithFilters();
+                }, 300);
+            });
+        }
+
+        // Size filter
+        document.querySelectorAll('.size-filter').forEach(cb => {
+            cb.addEventListener('change', function() {
+                updateSizeFilter();
+            });
+        });
+
+        // Brand filter
+        document.querySelectorAll('.brand-filter').forEach(cb => {
+            cb.addEventListener('change', function() {
+                updateBrandFilter();
+            });
+        });
+
+        // Color filter
+        document.querySelectorAll('.color-filter').forEach(cb => {
+            cb.addEventListener('change', function() {
+                updateColorFilter();
+            });
+        });
+
+        // Rating filter
+        document.querySelectorAll('.rating-filter').forEach(radio => {
+            radio.addEventListener('change', function() {
+                currentFilters.rating = parseInt(this.value) || 0;
+                currentPage = 1;
+                loadProductsWithFilters();
+            });
+        });
+
+        // Sort select (desktop)
+        const sortSelect = document.getElementById('desktopSortSelect');
+        if (sortSelect) {
+            sortSelect.addEventListener('change', function() {
+                currentFilters.sortBy = this.value;
+                currentPage = 1;
+                loadProductsWithFilters();
+            });
+        }
+
+        // Sort select (mobile)
+        const mobileSortSelect = document.getElementById('mobileSortSelect');
+        if (mobileSortSelect) {
+            mobileSortSelect.addEventListener('change', function() {
+                currentFilters.sortBy = this.value;
+                currentPage = 1;
+                loadProductsWithFilters();
+            });
+        }
+
+        // Clear filters button
+        const clearFiltersBtn = document.getElementById('clearFilters');
+        if (clearFiltersBtn) {
+            clearFiltersBtn.addEventListener('click', clearAllFilters);
+        }
+
+        // Mobile filter button
+        const mobileFilterBtn = document.getElementById('mobileFilterBtn');
+        if (mobileFilterBtn) {
+            mobileFilterBtn.addEventListener('click', function() {
+                const offcanvas = new bootstrap.Offcanvas(document.getElementById('mobileFilterOffcanvas'));
+                offcanvas.show();
+            });
+        }
+
+        // Mobile clear filters button
+        const mobileClearFiltersBtn = document.getElementById('mobileClearFilters');
+        if (mobileClearFiltersBtn) {
+            mobileClearFiltersBtn.addEventListener('click', function() {
+                clearMobileFilters();
+            });
+        }
+
+        // Apply filters button in mobile offcanvas
+        const applyFiltersBtn = document.getElementById('applyFiltersBtn');
+        if (applyFiltersBtn) {
+            applyFiltersBtn.addEventListener('click', function() {
+                updateFiltersFromMobile();
+            });
+        }
+
+        // Sync mobile and desktop sort selects
+        syncSortSelects();
+    }
+
+    function syncSortSelects() {
+        const desktopSort = document.getElementById('desktopSortSelect');
+        const mobileSort = document.getElementById('mobileSortSelect');
+
+        if (desktopSort && mobileSort) {
+            desktopSort.addEventListener('change', function() {
+                mobileSort.value = this.value;
+            });
+
+            mobileSort.addEventListener('change', function() {
+                desktopSort.value = this.value;
+            });
+        }
+    }
+
+    function updateFiltersFromMobile() {
+        // Get category from mobile
+        const activeMobileCategory = document.querySelector('.mobile-category-filter.active-category');
+        if (activeMobileCategory) {
+            currentFilters.category = activeMobileCategory.dataset.category || '';
+        }
+
+        // Get price from mobile slider
+        const mobilePriceSlider = document.getElementById('mobilePriceSlider');
+        if (mobilePriceSlider) {
+            currentFilters.maxPrice = parseInt(mobilePriceSlider.value);
+        }
+
+        // Get sizes from mobile
+        const selectedMobileSizes = Array.from(document.querySelectorAll('.mobile-size-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.sizes = selectedMobileSizes;
+
+        // Get brands from mobile
+        const selectedMobileBrands = Array.from(document.querySelectorAll('.mobile-brand-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.brands = selectedMobileBrands;
+
+        // Get colors from mobile
+        const selectedMobileColors = Array.from(document.querySelectorAll('.mobile-color-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.colors = selectedMobileColors;
+
+        // Get rating from mobile
+        const selectedMobileRating = document.querySelector('.mobile-rating-filter:checked');
+        if (selectedMobileRating) {
+            currentFilters.rating = parseInt(selectedMobileRating.value) || 0;
+        }
+
+        // Get sort from mobile
+        const mobileSortSelect = document.getElementById('mobileSortSelect');
+        if (mobileSortSelect) {
+            currentFilters.sortBy = mobileSortSelect.value;
+        }
+
+        // Update desktop UI to match
+        updateDesktopFiltersFromCurrent();
+
+        // Close offcanvas
+        const offcanvas = bootstrap.Offcanvas.getInstance(document.getElementById('mobileFilterOffcanvas'));
+        if (offcanvas) {
+            offcanvas.hide();
+        }
+
+        // Load products
+        currentPage = 1;
+        loadProductsWithFilters();
+    }
+
+    function updateDesktopFiltersFromCurrent() {
+        // Update category
+        document.querySelectorAll('.desktop-category-filter').forEach(btn => {
+            btn.classList.remove('active-category');
+            if (btn.dataset.category === currentFilters.category) {
+                btn.classList.add('active-category');
+            }
+        });
+
+        // Update price slider
+        updatePriceDisplay(currentFilters.maxPrice);
+
+        // Update size checkboxes
+        document.querySelectorAll('.desktop-size-filter').forEach(cb => {
+            cb.checked = currentFilters.sizes.includes(cb.value);
+        });
+
+        // Update brand checkboxes
+        document.querySelectorAll('.desktop-brand-filter').forEach(cb => {
+            cb.checked = currentFilters.brands.includes(cb.value);
+        });
+
+        // Update color checkboxes
+        document.querySelectorAll('.desktop-color-filter').forEach(cb => {
+            cb.checked = currentFilters.colors.includes(cb.value);
+        });
+
+        // Update rating radios
+        document.querySelectorAll('.desktop-rating-filter').forEach(radio => {
+            radio.checked = parseInt(radio.value) === currentFilters.rating;
+        });
+
+        // Update sort select
+        const desktopSortSelect = document.getElementById('desktopSortSelect');
+        if (desktopSortSelect) {
+            desktopSortSelect.value = currentFilters.sortBy;
+        }
+    }
+
+    function clearMobileFilters() {
+        // Clear all mobile filters
+        document.querySelectorAll('.mobile-category-filter').forEach(btn => {
+            btn.classList.remove('active-category');
+            if (btn.dataset.category === "") {
+                btn.classList.add('active-category');
+            }
+        });
+
+        const mobilePriceSlider = document.getElementById('mobilePriceSlider');
+        if (mobilePriceSlider) {
+            mobilePriceSlider.value = 50000;
+            updateMobilePriceDisplay(50000);
+        }
+
+        document.querySelectorAll('.mobile-size-filter:checked').forEach(cb => cb.checked = false);
+        document.querySelectorAll('.mobile-brand-filter:checked').forEach(cb => cb.checked = false);
+        document.querySelectorAll('.mobile-color-filter:checked').forEach(cb => cb.checked = false);
+
+        const mobileRatingAll = document.querySelector('.mobile-rating-filter[value="0"]');
+        if (mobileRatingAll) {
+            mobileRatingAll.checked = true;
+        }
+    }
+
+    function updatePriceDisplay(value) {
+        const maxPriceDisplay = document.getElementById('maxPriceDisplay');
+        if (maxPriceDisplay) {
+            maxPriceDisplay.textContent = '$' + value;
+        }
+        const priceSlider = document.getElementById('priceSlider');
+        if (priceSlider) {
+            priceSlider.value = value;
+        }
+    }
+
+    function updateMobilePriceDisplay(value) {
+        const mobileMaxPriceDisplay = document.getElementById('mobileMaxPriceDisplay');
+        if (mobileMaxPriceDisplay) {
+            mobileMaxPriceDisplay.textContent = '$' + value;
+        }
+        const mobilePriceSlider = document.getElementById('mobilePriceSlider');
+        if (mobilePriceSlider) {
+            mobilePriceSlider.value = value;
+        }
+    }
+
+    function updateSizeFilter() {
+        const selectedSizes = Array.from(document.querySelectorAll('.size-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.sizes = selectedSizes;
+        currentPage = 1;
+        loadProductsWithFilters();
+    }
+
+    function updateBrandFilter() {
+        const selectedBrands = Array.from(document.querySelectorAll('.brand-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.brands = selectedBrands;
+        currentPage = 1;
+        loadProductsWithFilters();
+    }
+
+    function updateColorFilter() {
+        const selectedColors = Array.from(document.querySelectorAll('.color-filter:checked'))
+            .map(cb => cb.value);
+        currentFilters.colors = selectedColors;
+        currentPage = 1;
+        loadProductsWithFilters();
+    }
+
+    function clearAllFilters() {
+        // Reset all filter values
+        currentFilters = {
+            search: '',
+            category: '',
+            maxPrice: 50000,
+            sizes: [],
+            brands: [],
+            colors: [],
+            rating: 0,
+            sortBy: 'featured'
+        };
+
+        // Reset desktop UI elements
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) searchInput.value = '';
+
+        document.querySelectorAll('.category-filter').forEach(btn => btn.classList.remove('active-category'));
+        const allCategoryBtn = document.querySelector('.category-filter[data-category=""]');
+        if (allCategoryBtn) allCategoryBtn.classList.add('active-category');
+
+        updatePriceDisplay(50000);
+
+        document.querySelectorAll('.size-filter:checked').forEach(cb => cb.checked = false);
+        document.querySelectorAll('.brand-filter:checked').forEach(cb => cb.checked = false);
+        document.querySelectorAll('.color-filter:checked').forEach(cb => cb.checked = false);
+
+        const ratingAllRadio = document.querySelector('.rating-filter[value="0"]');
+        if (ratingAllRadio) ratingAllRadio.checked = true;
+
+        const desktopSortSelect = document.getElementById('desktopSortSelect');
+        if (desktopSortSelect) desktopSortSelect.value = 'featured';
+
+        const mobileSortSelect = document.getElementById('mobileSortSelect');
+        if (mobileSortSelect) mobileSortSelect.value = 'featured';
+
+        // Reset mobile filters
+        clearMobileFilters();
+
+        // Reload products
+        currentPage = 1;
+        loadProductsWithFilters();
+    }
+
+    function initializeExistingModals() {
+        // Handle view details buttons for all products (initial and filtered)
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.btn-view-details')) {
+                e.preventDefault();
+                const button = e.target.closest('.btn-view-details');
+                const modalId = button.getAttribute('data-bs-target');
+
+                if (modalId) {
+                    let modalElement = document.querySelector(modalId);
+                    const productId = modalId.replace('#productModal_', '');
+
+                    if (!modalElement) {
+                        // Create modal if it doesn't exist
+                        const productData = allProductData[productId];
+                        if (productData) {
+                            createProductModal(productData);
+                            modalElement = document.querySelector(modalId);
+                        }
+                    }
+
+                    if (modalElement) {
+                        // Initialize quantity controls for this modal
+                        initializeModalQuantityControls(modalElement);
+
+                        const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+                        modal.show();
+                    } else {
+                        console.error('Modal element not found:', modalId);
+                    }
+                }
+            }
+        });
+    }
+
+    function loadProductsWithFilters() {
+        showLoading(true);
+
+        // Build query string
+        const queryParams = new URLSearchParams({
+            search: currentFilters.search,
+            category: currentFilters.category,
+            maxPrice: currentFilters.maxPrice,
+            sizes: currentFilters.sizes.join(','),
+            brands: currentFilters.brands.join(','),
+            colors: currentFilters.colors.join(','),
+            rating: currentFilters.rating,
+            sortBy: currentFilters.sortBy,
+            page: currentPage,
+            pageSize: 12
+        });
+
+        console.log('Loading products with params:', queryParams.toString());
+
+        // Make AJAX request
+        fetch(`/Explore/GetFilteredProductsAjax?${queryParams.toString()}`)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(data => {
+                if (data.success) {
+                    updateProductsGrid(data.products);
+                    updatePagination(data.totalProducts, data.totalPages, data.currentPage);
+                    updateProductCount(data.totalProducts);
+                    updatePageTitle(currentFilters.category);
+                    updateURL();
+                    // Store product data for modals
+                    storeProductData(data.products);
+                    // Create modals for loaded products
+                    createLoadedProductModals(data.products);
+                } else {
+                    showError(data.message || 'Failed to load products');
+                }
+            })
+            .catch(error => {
+                console.error('Error loading products:', error);
+                showError('An error occurred while loading products. Please try again.');
+            })
+            .finally(() => {
+                showLoading(false);
+            });
+    }
+
+    function storeProductData(products) {
+        // Store product data for modals
+        products.forEach(product => {
+            allProductData[product.productId] = product;
+        });
+    }
+
+    function createLoadedProductModals(products) {
+        // Create modals for newly loaded products
+        products.forEach(product => {
+            if (!document.querySelector(`#productModal_${product.productId}`)) {
+                createProductModal(product);
+            }
+        });
+    }
+
+    function updateProductsGrid(products) {
+        const productsContainer = document.getElementById('productsContainer');
+        if (!productsContainer) return;
+
+        if (products && products.length > 0) {
+            let productsHTML = '';
+
+            products.forEach(product => {
+                const ratingStars = getRatingStars(product.rating);
+                const priceDisplay = product.originalPrice > 0 && product.price < product.originalPrice
+                    ? `<span class="price">$${product.price.toFixed(2)}</span>
+    <span class="original-price text-muted"><del>$${product.originalPrice.toFixed(2)}</del></span>`
+                    : `<span class="price">$${product.price.toFixed(2)}</span>`;
+
+                const badges = [];
+                if (product.isNew) badges.push('<span class="product-badge">New</span>');
+                if (product.isSale) badges.push('<span class="product-badge sale-badge">Sale</span>');
+
+                const image = product.imagePath
+                    ? `
+    <img src="${product.imagePath}" class="card-img-top product-img" alt="${escapeHtml(product.name)}">`
+                    : `
+    <img src="https://via.placeholder.com/300x200?text=No+Image" class="card-img-top product-img" alt="No Image Available">`;
+
+                productsHTML += `
+    <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card product-card h-100" data-product-id="${product.productId}">
+            <div class="position-relative">
+                ${image}
+                ${badges.join('')}
+            </div>
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">${escapeHtml(product.name)}</h5>
+                <p class="card-text text-muted">${escapeHtml(product.brand || '')}</p>
+                <div class="rating mb-2">
+                    ${ratingStars}
+                    <span class="text-muted ms-1">(${product.rating.toFixed(1)})</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div>${priceDisplay}</div>
+                </div>
+                <div class="d-grid gap-2 mt-3">
+                    <button class="btn btn-outline-dark btn-view-details"
+                            data-bs-toggle="modal"
+                            data-bs-target="#productModal_${product.productId}">
+                        View Details
+                    </button>
+                    <button class="btn btn-dark btn-add-to-cart"
+                            onclick="addToCart(${product.productId}, '${escapeHtml(product.name).replace(/'/g, " \\'")}')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+                `;
+            });
+
+            productsContainer.innerHTML = productsHTML;
+
+        } else {
+            productsContainer.innerHTML = `
+    <div class="col-12">
+        <div class="text-center py-5">
+            <i class="fas fa-search fa-3x text-muted mb-3"></i>
+            <h4 class="text-muted">No products found</h4>
+            <p class="text-muted">Try adjusting your filters or search term</p>
+            <button class="btn btn-dark" onclick="clearAllFilters()">Clear All Filters</button>
+        </div>
+    </div>
+            `;
+        }
+    }
+
+    function createProductModal(product) {
+        const sizeOptions = product.size ? product.size.split(',').map(size =>
+            `<span class="size-option" data-size="${size.trim()}">${size.trim()}</span>`
+        ).join('') : '';
+
+        const colorOptions = product.color ? product.color.split(',').map(color => {
+            const colorCode = getColorCode(color.trim());
+            return `<span class="color-option" style="background-color: ${colorCode}; border: 2px solid #ddd; width: 35px; height: 35px; display: inline-block; margin-right: 8px; border-radius: 50%; cursor: pointer; transition: all 0.3s;" data-color="${color.trim()}" title="${color.trim()}"></span>`;
+        }).join('') : '';
+
+        const modalHTML = `
+    <div class="modal fade product-modal" id="productModal_${product.productId}" tabindex="-1" aria-labelledby="productModal_${product.productId}Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-light border-bottom">
+                    <h5 class="modal-title fw-bold" id="productModal_${product.productId}Label">${escapeHtml(product.name)}</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="position-relative">
+                                ${product.imagePath
+                                ? `<img src="${product.imagePath}" class="modal-product-img w-100 rounded" alt="${escapeHtml(product.name)}">`
+                                : `<img src="https://via.placeholder.com/500x400?text=No+Image" class="modal-product-img w-100 rounded" alt="No Image Available">`
+                                }
+                            </div>
+                            ${product.isNew || product.isSale ? `
+                            <div class="mt-2">
+                                ${product.isNew ? '<span class="badge bg-success me-2">New</span>' : ''}
+                                ${product.isSale ? '<span class="badge bg-danger">Sale</span>' : ''}
+                            </div>
+                            ` : ''}
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                ${product.originalPrice > 0 && product.price < product.originalPrice
+                                ? `<h3 class="text-primary fw-bold">$${product.price.toFixed(2)} <small class="text-muted"><del>$${product.originalPrice.toFixed(2)}</del></small></h3>`
+                                : `<h3 class="text-primary fw-bold">$${product.price.toFixed(2)}</h3>`
+                                }
+                            </div>
+
+                            <div class="mb-3">
+                                <p class="text-muted small mb-1">Brand: <strong>${escapeHtml(product.brand || 'Unknown')}</strong></p>
+                                <p class="text-muted small mb-1">Category: <strong>${escapeHtml(product.categoryName || 'Uncategorized')}</strong></p>
+                                <div class="rating">
+                                    ${getRatingStars(product.rating)}
+                                    <span class="ms-2 badge bg-light text-dark">${product.rating.toFixed(1)}</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <p>${escapeHtml(product.description || 'No description available.')}</p>
+                            </div>
+
+                            ${product.size ? `
+                            <div class="mb-3">
+                                <label class="fw-bold mb-2">Available Sizes:</label>
+                                <div class="size-options d-flex flex-wrap gap-2">
+                                    ${sizeOptions}
+                                </div>
+                            </div>
+                            ` : ''}
+
+                            ${product.color ? `
+                            <div class="mb-3">
+                                <label class="fw-bold mb-2">Available Colors:</label>
+                                <div class="color-options d-flex flex-wrap gap-2">
+                                    ${colorOptions}
+                                </div>
+                            </div>
+                            ` : ''}
+
+                            <div class="mb-4">
+                                <label class="fw-bold mb-2">Quantity:</label>
+                                <div class="input-group" style="max-width: 150px;">
+                                    <button class="btn btn-outline-secondary quantity-minus" type="button">−</button>
+                                    <input type="text" class="form-control text-center quantity-input" value="1"
+                                           data-product-id="${product.productId}"
+                                           data-max-stock="${product.quantity || 10}" readonly>
+                                    <button class="btn btn-outline-secondary quantity-plus" type="button">+</button>
+                                </div>
+                                <small class="text-muted d-block mt-1">${product.quantity || 10} items in stock</small>
+                            </div>
+
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-dark btn-lg add-to-cart-from-modal"
+                                        data-product-id="${product.productId}"
+                                        data-product-name="${escapeHtml(product.name)}">
+                                    <i class="fas fa-shopping-cart me-2"></i> Add to Cart
+                                </button>
+                                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                                    Close
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        `;
+
+        // Add to modals container
+        let modalsContainer = document.getElementById('productModalsContainer');
+        if (!modalsContainer) {
+            modalsContainer = document.createElement('div');
+            modalsContainer.id = 'productModalsContainer';
+            document.body.appendChild(modalsContainer);
+        }
+
+        modalsContainer.innerHTML += modalHTML;
+
+        // Initialize modal controls
+        initializeModalForProduct(product.productId);
+    }
+
+    function initializeModalForProduct(productId) {
+        const modalId = `#productModal_${productId}`;
+        const modalElement = document.querySelector(modalId);
+
+        if (!modalElement) return;
+
+        // Initialize size options
+        const sizeOptions = modalElement.querySelectorAll('.size-option');
+        sizeOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                sizeOptions.forEach(o => {
+                    o.classList.remove('active');
+                    o.style.backgroundColor = '';
+                    o.style.color = '';
+                });
+                this.classList.add('active');
+                this.style.backgroundColor = '#000';
+                this.style.color = '#fff';
+            });
+        });
+
+        // Initialize color options
+        const colorOptions = modalElement.querySelectorAll('.color-option');
+        colorOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                colorOptions.forEach(o => {
+                    o.classList.remove('active');
+                    o.style.border = '2px solid #ddd';
+                });
+                this.classList.add('active');
+                this.style.border = '3px solid #000';
+            });
+        });
+
+        // Initialize quantity controls
+        initializeModalQuantityControls(modalElement);
+
+        // Initialize add to cart button
+        const addToCartBtn = modalElement.querySelector('.add-to-cart-from-modal');
+        if (addToCartBtn) {
+            addToCartBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const productId = this.dataset.productId;
+                const productName = this.dataset.productName;
+                const modal = this.closest('.modal');
+                const quantityInput = modal.querySelector('.quantity-input');
+                const quantity = quantityInput ? parseInt(quantityInput.value) : 1;
+                const size = modal.querySelector('.size-option.active')?.dataset.size || null;
+                const color = modal.querySelector('.color-option.active')?.dataset.color || null;
+
+                addToCart(productId, productName, quantity, size, color);
+
+                // Close modal
+                const modalInstance = bootstrap.Modal.getInstance(modal);
+                if (modalInstance) {
+                    modalInstance.hide();
+                }
+            });
+        }
+    }
+
+    function initializeModalQuantityControls(modalElement) {
+        // Initialize quantity controls for a specific modal
+        const quantityMinus = modalElement.querySelector('.quantity-minus');
+        const quantityPlus = modalElement.querySelector('.quantity-plus');
+        const quantityInput = modalElement.querySelector('.quantity-input');
+
+        if (quantityMinus && quantityInput) {
+            // Remove existing event listeners
+            const newMinus = quantityMinus.cloneNode(true);
+            quantityMinus.parentNode.replaceChild(newMinus, quantityMinus);
+
+            newMinus.addEventListener('click', function() {
+                const input = this.nextElementSibling;
+                if (parseInt(input.value) > 1) {
+                    input.value = parseInt(input.value) - 1;
+                }
+            });
+        }
+
+        if (quantityPlus && quantityInput) {
+            // Remove existing event listeners
+            const newPlus = quantityPlus.cloneNode(true);
+            quantityPlus.parentNode.replaceChild(newPlus, quantityPlus);
+
+            newPlus.addEventListener('click', function() {
+                const input = this.previousElementSibling;
+                const maxStock = parseInt(input.dataset.maxStock || 100);
+                if (parseInt(input.value) < maxStock) {
+                    input.value = parseInt(input.value) + 1;
+                }
+            });
+        }
+    }
+
+    function initializeQuantityControls() {
+        // Initialize quantity controls for all existing modals
+        document.querySelectorAll('.product-modal').forEach(modalElement => {
+            initializeModalQuantityControls(modalElement);
+        });
+    }
+
+    function getColorCode(colorName) {
+        const colors = {
+            'black': '#000000',
+            'white': '#ffffff',
+            'blue': '#0000ff',
+            'red': '#ff0000',
+            'green': '#008000',
+            'yellow': '#ffff00',
+            'purple': '#800080',
+            'pink': '#ffc0cb',
+            'orange': '#ffa500',
+            'brown': '#a52a2a',
+            'gray': '#808080',
+            'grey': '#808080',
+            'dark grey': '#333333',
+            'navy': '#001f3f',
+            'cyan': '#00ffff',
+            'magenta': '#ff00ff',
+            'maroon': '#800000',
+            'olive': '#808000',
+            'teal': '#008080'
+        };
+        return colors[colorName.toLowerCase()] || '#cccccc';
+    }
+
+    function getRatingStars(rating) {
+        let stars = '';
+        for (let i = 1; i <= 5; i++) {
+            if (i <= Math.floor(rating)) {
+                stars += '<i class="fas fa-star text-warning"></i>';
+            } else if (i === Math.ceil(rating) && rating % 1 > 0) {
+                stars += '<i class="fas fa-star-half-alt text-warning"></i>';
+            } else {
+                stars += '<i class="far fa-star text-warning"></i>';
+            }
+        }
+        return stars;
+    }
+
+    function updatePagination(totalProducts, totalPages, currentPage) {
+        const paginationContainer = document.getElementById('paginationContainer');
+        if (!paginationContainer) return;
+
+        if (totalPages > 1) {
+            let paginationHTML = `
+    <nav aria-label="Product pagination" class="mt-5">
+        <ul class="pagination justify-content-center flex-wrap">
+            <li class="page-item ${currentPage === 1 ? 'disabled' : ''}">
+                <a class="page-link" href="#" onclick="changePage(${currentPage - 1}); return false;">
+                    Previous
+                </a>
+            </li>
+            `;
+
+            // Show page numbers
+            const startPage = Math.max(1, currentPage - 2);
+            const endPage = Math.min(totalPages, startPage + 4);
+
+            for (let i = startPage; i <= endPage; i++) {
+            paginationHTML += `
+            <li class="page-item ${i === currentPage ? 'active' : ''}">
+                <a class="page-link" href="#" onclick="changePage(${i}); return false;">
+                    ${i}
+                </a>
+            </li>
+            `;
+            }
+
+            paginationHTML += `
+            <li class="page-item ${currentPage === totalPages ? 'disabled' : ''}">
+                <a class="page-link" href="#" onclick="changePage(${currentPage + 1}); return false;">
+                    Next
+                </a>
+            </li>
+        </ul>
+    </nav>
+            `;
+
+            paginationContainer.innerHTML = paginationHTML;
+        } else {
+            paginationContainer.innerHTML = '';
+        }
+    }
+
+    function updateProductCount(count) {
+        const productCountElement = document.getElementById('productCount');
+        if (productCountElement) {
+            productCountElement.textContent = `(${count} products found)`;
+        }
+    }
+
+    function updatePageTitle(category) {
+        const pageTitle = document.getElementById('pageTitle');
+        if (pageTitle) {
+            const titleText = category ? category : 'All Products';
+            const countElement = document.getElementById('productCount');
+            const countText = countElement ? countElement.textContent : '';
+            pageTitle.innerHTML = `${titleText} <small class="text-muted fs-6">${countText}</small>`;
+        }
+    }
+
+    function updateURL() {
+        const params = new URLSearchParams({
+            search: currentFilters.search,
+            category: currentFilters.category,
+            maxPrice: currentFilters.maxPrice,
+            sizes: currentFilters.sizes.join(','),
+            brands: currentFilters.brands.join(','),
+            colors: currentFilters.colors.join(','),
+            rating: currentFilters.rating,
+            sortBy: currentFilters.sortBy,
+            page: currentPage
+        });
+
+        const newUrl = `${window.location.pathname}?${params.toString()}`;
+        window.history.replaceState({}, '', newUrl);
+    }
+
+    function changePage(page) {
+        if (page < 1 || page > 1000) return;
+
+        currentPage = page;
+        loadProductsWithFilters();
+
+        // Scroll to top of products
+        const productsSection = document.querySelector('.filter-section');
+        if (productsSection) {
+            productsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    }
+
+    function showLoading(show) {
+        const loadingIndicator = document.getElementById('loadingIndicator');
+        if (loadingIndicator) {
+            loadingIndicator.style.display = show ? 'block' : 'none';
+        }
+
+        // Disable filter buttons while loading
+        const filterButtons = document.querySelectorAll('button, input, select');
+        filterButtons.forEach(btn => {
+            if (btn.id !== 'clearFilters' && btn.id !== 'mobileClearFilters' && !btn.closest('.btn-view-details')) {
+                btn.disabled = show;
+            }
+        });
+    }
+
+    function showError(message) {
+        const notification = document.createElement('div');
+        notification.className = 'alert alert-danger alert-dismissible fade show position-fixed';
+        notification.style.cssText = 'top: 20px; right: 20px; z-index: 9999; min-width: 300px;';
+        notification.innerHTML = `
+    <div class="d-flex align-items-center">
+        <i class="fas fa-exclamation-circle me-2"></i>
+        <div>${message}</div>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        `;
+
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+            if (notification.parentNode) {
+                notification.remove();
+            }
+        }, 5000);
+    }
+
+    function escapeHtml(text) {
+        if (!text) return '';
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
+    }
+
+    // Cart functions
+    function addToCart(productId, productName, quantity = 1, size = null, color = null) {
+        const requestData = {
+            productId: parseInt(productId),
+            quantity: quantity,
+            size: size,
+            color: color
+        };
+
+        const token = document.querySelector('input[name="__RequestVerificationToken"]')?.value
+            || document.querySelector('meta[name="request-verification-token"]')?.getAttribute('content');
+
+        if (!token) {
+            console.error('Anti-forgery token not found');
+            showNotification('Security token missing', 'error');
+            return;
+        }
+
+        fetch('/Cart/AddToCart', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'RequestVerificationToken': token
+            },
+            body: JSON.stringify(requestData)
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            if (data.success) {
+                showNotification(data.message || `${productName} added to cart!`, 'success');
+                updateCartCountUI(data.cartCount || data.count || 0);
+            } else {
+                showNotification(data.message || 'Failed to add item to cart', 'error');
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            showNotification('An error occurred while adding to cart. Please try again.', 'error');
+        });
+    }
+
+    function updateCartCountUI(count) {
+        const cartCount = document.getElementById('cartCount');
+        if (cartCount) {
+            cartCount.textContent = count;
+            cartCount.style.display = count > 0 ? 'block' : 'none';
+        }
+    }
+
+    function showNotification(message, type = 'success') {
+        // Remove existing notifications
+        document.querySelectorAll('.alert.position-fixed').forEach(alert => alert.remove());
+
+        const notification = document.createElement('div');
+        notification.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+        notification.style.cssText = 'top: 20px; right: 20px; z-index: 9999; min-width: 300px; max-width: 400px;';
+        notification.innerHTML = `
+    <div class="d-flex align-items-center">
+        <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'} me-2"></i>
+        <div>${message}</div>
+    </div>
+    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        `;
+
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+            if (notification.parentNode) {
+                notification.remove();
+            }
+        }, 3000);
+    }
+
+    // Make functions globally available
+    window.changePage = changePage;
+    window.clearAllFilters = clearAllFilters;
+    window.addToCart = addToCart;
+</script>
+@functions {
+    private string GetColorCode(string colorName)
+    {
+        return colorName.ToLower() switch
+        {
+            "black" => "#000000",
+            "white" => "#ffffff",
+            "blue" => "#0000ff",
+            "red" => "#ff0000",
+            "green" => "#008000",
+            "yellow" => "#ffff00",
+            "purple" => "#800080",
+            "pink" => "#ffc0cb",
+            "orange" => "#ffa500",
+            "brown" => "#a52a2a",
+            "gray" => "#808080",
+            "grey" => "#808080",
+            _ => "#cccccc"
+        };
+    }
+}

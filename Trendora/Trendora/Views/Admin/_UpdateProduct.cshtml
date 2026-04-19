@@ -1,0 +1,147 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+
+
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+<div class="management-section" id="editProductSection" style="display: none;">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-edit"></i>
+            Edit Product
+        </h2>
+        <button class="close-section" onclick="hideSection('editProductSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <form id="editProductForm" class="row g-3" method="post" enctype="multipart/form-data">
+        @Html.AntiForgeryToken()
+        <input type="hidden" id="editProductId" name="ProductId">
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" id="editName" name="Name" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Category</label>
+            <select class="form-select" id="editCategoryId" name="CategoryId" required>
+                <option value="">Select Category</option>
+                @foreach (var category in allCategories)
+                {
+                    <option value="@category.CategoryId">@category.Name</option>
+                }
+            </select>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Brand</label>
+            <input type="text" class="form-control" id="editBrand" name="Brand" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Price</label>
+            <input type="number" class="form-control" id="editPrice" name="Price" step="0.01" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Original Price</label>
+            <input type="number" class="form-control" id="editOriginalPrice" name="OriginalPrice" step="0.01" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Color</label>
+            <input type="text" class="form-control" id="editColor" name="Color" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Gender</label>
+            <select class="form-select" id="editGender" name="Gender" required>
+                <option value="">Select Gender</option>
+                <option value="Men">Men</option>
+                <option value="Women">Women</option>
+                <option value="Unisex">Unisex</option>
+                <option value="Kids">Kids</option>
+            </select>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Quantity</label>
+            <input type="number" class="form-control" id="editQuantity" name="Quantity" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Rating</label>
+            <input type="number" class="form-control" id="editRating" name="Rating" step="0.1" min="0" max="5" required>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Size (comma separated)</label>
+            <input type="text" class="form-control" id="editSize" name="Size" placeholder="e.g., S, M, L">
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Description</label>
+            <textarea class="form-control" id="editDescription" name="Description" rows="3" required></textarea>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Is New?</label>
+            <select class="form-select" id="editIsNew" name="IsNew">
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+            </select>
+        </div>
+
+        <div class="col-md-6 col-12">
+            <label class="form-label">Is Sale?</label>
+            <select class="form-select" id="editIsSale" name="IsSale">
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+            </select>
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Product Image</label>
+            <div class="mb-2" id="currentImagePreview"></div>
+            <input type="file" class="form-control" name="ImageFile" accept="image/*">
+            <div class="form-text">Leave empty to keep current image</div>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary w-100 py-2">
+                <i class="fas fa-save me-2"></i>Update Product
+            </button>
+        </div>
+    </form>
+</div>

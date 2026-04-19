@@ -1,0 +1,90 @@
+﻿@model Trendora.Models.ViewModels.HomeViewModel
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">@Model.title</h2>
+        <div class="row g-4">
+            @if (Model != null )
+            {
+                foreach (var product in Model.FeaturedProducts)
+                {
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card product-card shadow-sm">
+
+                            <img src="@(string.IsNullOrEmpty(product.ImagePath)
+                                                                                                              ? "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=600&q=80"
+                                                                                                              : product.ImagePath)"
+                         class="card-img-top product-img"
+                         alt="@product.Name" />
+
+                            <div class="card-body">
+                                <h5 class="card-title">@product.Name</h5>
+                                <p class="card-text text-primary fw-bold">$@product.Price.ToString("N2")</p>
+
+                        @if (product.Quantity <= 0)
+                                {
+                                    <span class="badge bg-danger mb-2">Out of Stock</span>
+                                }
+                                else if (product.Quantity < 10)
+                                {
+                                    <span class="badge bg-warning mb-2">Low Stock</span>
+                                }
+
+                                <div class="rating mb-2">
+                                    @{
+                                        int stars = (int)Math.Round(product.Rating);
+                                    }
+
+                                    @for (int i = 1; i <= 5; i++)
+                                    {
+                                        if (i <= stars)
+                                        {
+                                            <i class="fas fa-star text-warning"></i>
+                                        }
+                                        else
+                                        {
+                                            <i class="far fa-star text-warning"></i>
+                                        }
+                                    }
+
+                                    <small class="text-muted ms-2">(@product.Rating.ToString("0.0"))</small>
+                                </div>
+
+
+
+
+                                <form method="get" action="/Explore/">
+
+                                    <button type="submit" class="btn btn-dark w-100">Shop Now</button>
+
+                                </form>
+
+
+                            </div>
+
+                            @if (product.IsSale)
+                            {
+                                <div class="position-absolute top-0 start-0 m-2">
+                                    <span class="badge bg-danger">SALE</span>
+                                </div>
+                            }
+
+                            @if (product.IsNew)
+                            {
+                                <div class="position-absolute top-0 end-0 m-2">
+                                    <span class="badge bg-success">NEW</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center">
+                    <p>No @(Model.title) products available.</p>
+                </div>
+            }
+        </div>
+    </div>
+</section>

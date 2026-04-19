@@ -1,0 +1,112 @@
+﻿@using System.Web
+@model IEnumerable<Trendora.Models.Product>
+
+
+@{
+    Layout = null;
+    var allCategories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var allCustomers = ViewBag.Customers as List<Customer> ?? new List<Customer>();
+    var allOrders = ViewBag.Orders as List<Order> ?? new List<Order>();
+
+    // Stats calculations
+    var totalProducts = Model?.Count() ?? 0;
+    var totalCategories = allCategories.Count;
+    var totalCustomers = (ViewBag.TotalCustomers ?? 1) - 1;
+    var totalOrders = ViewBag.TotalOrders ?? 0;
+    var totalRevenue = ViewBag.TotalRevenue ?? 0;
+
+    // For charts
+    var monthlySales = new[]
+    {
+        new { Month = "Jan", Sales = 45000 },
+        new { Month = "Feb", Sales = 52000 },
+        new { Month = "Mar", Sales = 48000 },
+        new { Month = "Apr", Sales = 61000 },
+        new { Month = "May", Sales = 55000 },
+        new { Month = "Jun", Sales = 72000 }
+    };
+
+    var categorySales = allCategories.Select(c => new
+    {
+        Category = c.Name,
+        Sales = (c.ProductQuantity) * 1200,
+        Products = c.ProductQuantity
+    }).ToList();
+}
+<div class="management-section" id="customersSection">
+    <div class="section-header">
+        <h2 class="section-title">
+            <i class="fas fa-users"></i>
+            Customer Management
+        </h2>
+        <button class="close-section" onclick="hideSection('customersSection')">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="table-header">
+        <h5 class="mb-0">All Customers (@totalCustomers)</h5>
+        <div class="search-box">
+            <input type="text" id="customerSearch" class="form-control form-control-sm"
+                   placeholder="Search customers...">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <div class="scrollable-table">
+        <table class="table data-table" id="customersTable">
+            <thead>
+                <tr>
+                    <th>Customer</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Orders</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in allCustomers)
+                {
+                    var customerOrders = allOrders.Where(o => o.CustomerId == c.Id).ToList();
+                    <tr>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                @if (c.ProfileImgPath != null)
+                                {
+                                    <img src="@c.ProfileImgPath" width="40" height="40" class="rounded-circle me-2">
+                                }
+                                <div>
+                                    <strong>@c.FullName</strong><br>
+                                    <small class="text-muted">Joined: @c.CreatedAt.ToString("MMM yyyy")</small>
+                                </div>
+                            </div>
+                        </td>
+                        <td>@c.Email</td>
+                        <td>@(c.PhoneNumber ?? "N/A")</td>
+                        <td>
+                            <span class="badge bg-primary">@customerOrders.Count</span>
+                            <div class="small text-muted">
+                                Rs @customerOrders.Where(o => o.Status != "Cancelled").Sum(o => o.Total).ToString("N2")
+                            </div>
+                        </td>
+                        <td>
+                            @if (customerOrders.Count == 0)
+                            {
+                                <button class="btn btn-sm btn-outline-danger" onclick="deleteCustomer('@c.Id')">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            }
+                            else
+                            {
+                                <button class="btn btn-sm btn-outline-secondary" disabled
+                                        title="Customer has @customerOrders.Count order(s)">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

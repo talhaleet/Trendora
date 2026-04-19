@@ -1,0 +1,42 @@
+﻿body {
+    background-color: #f8f9fa;
+}
+
+.success-box {
+    max-width: 600px;
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    margin-top: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+    .success-box img {
+        width: 120px;
+    }
+
+.btn-home, .btn-order {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.btn-home {
+    background-color: #212121;
+    color: #fff;
+}
+
+    .btn-home:hover {
+        background-color: #111;
+    }
+
+.btn-order {
+    border: 1px solid #212121;
+    color: #212121;
+}
+
+    .btn-order:hover {
+        background-color: #212121;
+        color: #fff;
+    }
